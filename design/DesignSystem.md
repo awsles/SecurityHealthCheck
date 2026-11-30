@@ -1,3 +1,7 @@
+# v0.5.0 motion update
+
+Maintain all approved visual tokens. Motion is user-scroll-linked, not an endless loop. Architecture stage pins only above 900px width and at least 780px viewport height for A; B stays in flow. All descriptions remain in document flow, manual controls work without auto-follow, and reduced-motion removes pinning and animation. Risk and report emphasis is decorative and never hides content. Theme values remain in Metropolitan.css; motion mechanics are in Animations.css and motion.js.
+
 # v0.4.0 controlling update
 
 Approved immersive hero, bordered panels, distinct transitions and architectural lead. `--lead-supporting-image` in Metropolitan.css controls the lead decorative photo. No office photo above layers; eight service illustrations, live report and ten sections now implemented. Historical notes below are retained for context and are superseded where inconsistent.

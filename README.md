@@ -1,8 +1,10 @@
 # SecurityHealthCheck.org — Website design and production specification
 
-**Version:** 0.4.0 · Integrated visual identity, structure and artwork
-**Status:** Complete structural preview; motion, substantive content and launch QA remain.
+**Version:** 0.5.0 · Motion and interactive storytelling
+**Status:** Motion prototype complete; architecture animation selection, substantive content and launch QA remain.
 **Purpose:** This README is a self-contained brief for a designer, developer, or a new ChatGPT conversation. It defines the service, creative direction, content, technical requirements, production sequence and acceptance criteria. Treat explicit requirements as binding and proposed defaults as changeable pending approval.
+
+> **v0.5.0 controlling release note:** v0.4.0 approved. Preserve Metropolitan, Refined Serif, original logo and Lines1, immersive hero, bordered cards, distinct section transitions, architectural supporting image and no photograph above layers. Scroll-driven three-layer architecture, restrained hero drift, risk chain, report roadmap, and local-only phishing scenario implemented. Default A (desktop pinned; normal flow on small/short screens); B normal flow is available in the separate comparison preview. Await user choice. Manual layer selection pauses auto-follow until Resume; reduced motion disables scroll animation and pinning. No new artwork or external dependencies. All corporate endorsement, actual contact, pricing, privacy/terms and regulatory wording remain deferred. Hosting/ownership excluded. Next v0.6 content, after motion choice.
 
 > **v0.4.0 controlling release note:** Architectural photography B approved; theme-owned `--lead-supporting-image` in Metropolitan.css. Original Lines1.svg and logo preserved. Immersive hero B, bordered panels B, distinct transitions A. Remove office-context image above the architecture diagram and temporary A/B controls. Ten homepage sections and six supporting pages are now implemented. Eight original technical SVGs and dedicated generated architecture image replace provisional crops; report uses real HTML. Artwork provenance in design/ArtworkInventory.md. This controlling note supersedes historical proposed alternatives and descriptions below. No corporate endorsement, real contact, pricing, privacy/terms or final regulatory wording; hosting/ownership excluded. Next v0.5.0 motion.
 

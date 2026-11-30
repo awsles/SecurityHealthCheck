@@ -1,4 +1,4 @@
-# Decision record — v0.4.0
+# Decision record — v0.5.0
 
 
 
@@ -20,11 +20,15 @@
 - Combined milestones 0.2.4, 0.3.0 and 0.4.0 (option C).
 - No third-party stock artwork; all artwork sources and rights in ArtworkInventory.md.
 
+- v0.4.0 preview approved; preserve its visual identity and artwork.
+
 ## Implementation choices
 - Dedicated high-resolution generated architectural image replaces low-resolution crop in same direction.
 - Eight original SVG service illustrations and functional HTML report; removed report crop.
 - Supporting page drafts; no legal or commercial content finalized.
 - No downloadable sample PDF yet; HTML sample provided.
 
+- Motion comparison: A desktop pinned (provisional default), B normal page flow. Manual control and reduced motion supported. No additional assets.
+
 ## Pending
-- v0.5 motion and interactive storytelling; v0.6 detailed content; v0.8 comprehensive QA; v0.9 rights, commercial/legal and endorsement review.
+- User selection of architecture motion A or B; v0.6 detailed content; v0.8 comprehensive QA; v0.9 rights, commercial/legal and endorsement review.

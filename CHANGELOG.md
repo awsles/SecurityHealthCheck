@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.5.0 — Motion and interaction
+- Preserved approved v0.4.0 theme, imagery, layouts and service scope.
+- Added `js/motion.js`, scroll-linked hero drift, progressive architecture layer separation, risk highlights and report roadmap progression.
+- Added desktop pinned A and normal-flow B comparison; canonical website provisionally A, without review controls.
+- Layer controls pause automatic following; Resume returns to scroll-driven mode. Smaller/short screens use normal flow; reduced motion disables automatic animation.
+- Interactive fictional phishing example with local feedback, reset and native details fallback; no network or storage.
+- No new artwork or external libraries.
+
 ## v0.4.0 — combined v0.2.4, v0.3.0, v0.4.0
 - Architecture B chosen; CSS artwork token, photo replaced with dedicated full-size generated study.
 - Removed photo above diagram and obsolete comparison controls.

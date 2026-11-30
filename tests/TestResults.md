@@ -1,17 +1,12 @@
-# v0.4.0 test results
+# v0.5.0 test results
 
-Chromium embedded-document tests. Direct file navigation was blocked by administrator policy; multi-file execution is not verified. Supporting pages rendered with inline styles, not actual external assets.
+- 320px embedded comparison: both layouts, manual override/resume, quiz, sample report dialog, reduced motion, no overflow/errors/external requests passed.
+- 390px embedded comparison: both layouts, manual override/resume, quiz, sample report dialog, reduced motion, no overflow/errors/external requests passed.
+- 768px embedded comparison: both layouts, manual override/resume, quiz, sample report dialog, reduced motion, no overflow/errors/external requests passed.
+- 1440px embedded comparison: both layouts, manual override/resume, quiz, sample report dialog, reduced motion, no overflow/errors/external requests passed.
+- Desktop pinned: automatic selection of all three layers verified.
+- Direct multi-file file:// test unavailable: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at file:///mnt/data/SecurityHealthCheck-v0.5.0/website/index.html
 
-- HTML links/assets and anchor targets verified; all SVG XML parsed; supplied logo and Lines1 unchanged; office photo absent.
-- standalone 320px: interactions, no horizontal overflow, no runtime errors, no external requests.
-- standalone 390px: interactions, no horizontal overflow, no runtime errors, no external requests.
-- standalone 768px: interactions, no horizontal overflow, no runtime errors, no external requests.
-- standalone 1440px: interactions, no horizontal overflow, no runtime errors, no external requests.
-- sample-report.html: embedded style rendering at 390 and 1440px, no overflow or JS errors.
-- assurance.html: embedded style rendering at 390 and 1440px, no overflow or JS errors.
-- about.html: embedded style rendering at 390 and 1440px, no overflow or JS errors.
-- contact.html: embedded style rendering at 390 and 1440px, no overflow or JS errors.
-- deliverables.html: embedded style rendering at 390 and 1440px, no overflow or JS errors.
-- assessment.html: embedded style rendering at 390 and 1440px, no overflow or JS errors.
+Not performed: Safari/Firefox, formal accessibility audit, production rights clearance and final performance profiling.
 
-Not performed: Firefox/Safari, formal WCAG audit, full performance profiling, production rights clearance, and live enquiry testing.
+- All website asset bytes unchanged from v0.4.0; SVG XML and local source href/src paths validated.
