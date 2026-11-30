@@ -24,3 +24,8 @@ Current release: v0.9.0.1. Each release is a complete source-tree ZIP; milestone
 | 1.0.0 | Production-ready package | Approved static website, assets, docs and test results; not deployment |
 
 Next: v0.9.1 commercial and corporate decisions; outstanding QA remains a release gate. Enquiry is local-only with direct email; no alternative enquiry integrations planned. No additional logo exploration; commercial, legal and regulatory matters deferred until v0.9.
+
+
+## v0.9.0.2 — Historical image correction
+
+Direct remote image URLs for all 15 entries, original source pages retained as image click targets, plain captions, documented alternate sources and licensing, no new downloaded/generated thumbnails. The history HTML remains separate. Internet access is required; source providers may restrict display. Rights clearance remains a release gate.

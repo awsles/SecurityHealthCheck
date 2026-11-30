@@ -64,3 +64,8 @@
 - Local enquiry only; enquiries@securityhealthcheck.org unchanged; no scheduling or external form integration.
 - Conservative metadata; pre-production noindex retained. No hosting or domain ownership work.
 - Sample report unchanged; advanced assessments, commercial and legal items deferred to v0.9.
+
+
+## v0.9.0.2 — Historical image correction
+
+Direct remote image URLs for all 15 entries, original source pages retained as image click targets, plain captions, documented alternate sources and licensing, no new downloaded/generated thumbnails. The history HTML remains separate. Internet access is required; source providers may restrict display. Rights clearance remains a release gate.

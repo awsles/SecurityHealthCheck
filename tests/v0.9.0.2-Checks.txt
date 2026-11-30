@@ -1,0 +1,4 @@
+PASS: 15 direct image URLs, all original click destinations and descriptions/italics unchanged, 15 non-clickable captions, exact CSP image origin allowlist, standalone CSS/JS parity. Remote image candidates retrieved through web search/page image links; NGS primary returned 403 and alternate URLs supplied. Direct browser network requests cannot be verified here (container DNS unavailable). No cross-browser, offline remote image display or commercial rights verification claimed.
+
+PASS Chromium 390px, simulated image responses: all 15 images render, no visible fallback, plain captions, no horizontal overflow.
+PASS Chromium 1440px, simulated image responses: all 15 images render, no visible fallback, plain captions, no horizontal overflow.

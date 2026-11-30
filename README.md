@@ -619,3 +619,8 @@ Open `START-HERE.md`. See `design/ArtworkInventory.md` for sources and rights. T
 ## v0.9.0.1: The Art of Looking Closer
 
 Link below the Business Challenge narrative opens `website/moments-in-history.html` in a modal. Source: `design/references/MomentsInHistory.md`. The private preview uses its separate companion `MomentsInHistory.html` (keep beside `SecurityHealthCheck-Preview.html`). Fifteen exact external image URLs are allowed only by the history page CSP; they point to source pages and may not display. Click source links instead. No local thumbnails generated. Publication requires a rights and privacy review. The existing hero, report, enquiry, and all other functionality are unchanged. Next planned milestone remains v0.9.1.
+
+
+## v0.9.0.2 — Historical image correction
+
+Direct remote image URLs for all 15 entries, original source pages retained as image click targets, plain captions, documented alternate sources and licensing, no new downloaded/generated thumbnails. The history HTML remains separate. Internet access is required; source providers may restrict display. Rights clearance remains a release gate.

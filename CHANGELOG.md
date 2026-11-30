@@ -100,3 +100,8 @@
 - Responsive CSS, reduced-motion handling, native keyboard-accessible controls, no external runtime dependencies.
 - Included standalone preview, separate source files, reference pack, screenshots, roadmap, decision record and test report.
 - Deferred full motion storytelling, finished photography, production artwork, supporting pages and final commercial/legal material.
+
+
+## v0.9.0.2 — Historical image correction
+
+Direct remote image URLs for all 15 entries, original source pages retained as image click targets, plain captions, documented alternate sources and licensing, no new downloaded/generated thumbnails. The history HTML remains separate. Internet access is required; source providers may restrict display. Rights clearance remains a release gate.
