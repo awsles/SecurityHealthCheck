@@ -1,3 +1,7 @@
+# v0.9.4.1 — Approved quiz presentation
+
+- White email box, monospace type, exact supplied From and Subject lines, blank line, and body. Existing quiz behavior unchanged.
+
 # v0.9.4 — Current decisions (supersede prior proposals)
 
 - No public pricing or standard commercial engagement scope; contact details and corporate endorsement placeholders only. No endorsement claimed.

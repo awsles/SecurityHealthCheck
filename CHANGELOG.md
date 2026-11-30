@@ -1,3 +1,7 @@
+# v0.9.4.1 — Illustrative email presentation
+
+- Display the supplied example email verbatim in a white, bordered, monospace box, preserving line breaks and wrapping long text on mobile. Quiz answers, feedback and all other website content unchanged.
+
 # v0.9.4 — Pre-production preparation (combined)
 
 - Added Privacy Notice, Website Terms of Use and Accessibility Statement, with footer links and standalone preview popups. Added form-level notice before enquiry fields.

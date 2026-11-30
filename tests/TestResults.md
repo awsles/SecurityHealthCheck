@@ -1,3 +1,7 @@
+# v0.9.4.1 — Targeted regression
+
+PASS: Embedded Chromium at 320, 390, 768, and 1440 px: white background, monospace stack, preserved line breaks, no horizontal overflow inside email, correct-answer feedback and reset. Source and preview use identical markup and CSS rule. Direct multi-file and cross-browser testing not repeated. Previous production gates remain open.
+
 # v0.9.0 test results
 
 PASS: Eight source pages: local links/fragments, image alternatives, unique IDs, H1/main, noindex, CSS URLs, SVG XML, JS syntax.
