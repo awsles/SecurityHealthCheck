@@ -1,3 +1,7 @@
+# v0.7.0 refinement
+
+Font stacks and palette unchanged. Eight assessment titles use title case and spelled-out “and”; Oxford commas in copy. Card grid: four above 1100px, two from 561–1100px, one below. Aligned heading areas in multi-column grids; mobile header navigation is a two-column grid at ≤560px, four at ≤900px, with 44px targets. Existing immersive hero and artwork preserved. Accordion initially collapsed; first layer highlighted.
+
 # v0.5.1 architecture refinement
 
 The v0.4.0 two-column architecture layout is restored: introduction and three native disclosure rows on the left, original illustrative architecture on the right (stacked at narrow widths). Narrative 14px body with bold lead-in, one open at a time, click again to close. Initial first layer open; highlight remains on collapse. No pinned or scroll-controlled selection. Other v0.5.0 features are retained. Historical descriptions below are superseded for this section.

@@ -13,3 +13,6 @@ Test exclusive disclosure, repeat-click close and reopen, keyboard controls, cor
 
 ## v0.6.0
 Verify initial accordion collapse, highlight/toggle behavior, exact requested content, preserved sample placeholder and art, contact navigation, required fields, optional fields, encoded mailto body, copy/select fallback, reset and stale draft clearing, no JS fallback, no external requests or storage, four viewport widths and supporting page links. Do not send a real email during testing.
+
+## v0.7.0
+Verify exact eight headings on both pages, unchanged typography tokens and artwork, responsive grid and mobile header, no overflow, direct enquiry link, existing interactions, reduced motion and no-script fallback. Preserve sample report source unchanged. Full QA scheduled for v0.8.

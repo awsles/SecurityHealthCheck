@@ -1,4 +1,4 @@
-# Decision record — v0.6.0
+# Decision record — v0.7.0
 
 
 
@@ -31,10 +31,19 @@
 - v0.5.1: User chose restored v0.4.0 layout with compact accordion instead of either motion variant. One open at a time; repeat click closes. All narratives initially collapsed (v0.6.0); retain last highlighted layer on collapse. Other motion retained.
 
 ## Pending
-- v0.7 refinement; v0.8 comprehensive QA; v0.9 advanced assessments page, contact mailbox verification, rights, commercial/legal and endorsement review.
+- v0.8 comprehensive QA; v0.9 advanced assessments page, contact mailbox verification, rights, commercial/legal and endorsement review.
 
 ## v0.6.0 approved
 - Inclusive hero wording; social engineering in email; ransomware defense in computers/network assessment.
 - Business assurance includes data protection compliance and separately scoped readiness.
 - Local enquiry builder plus direct mailto to enquiries@securityhealthcheck.org; no external enquiry integrations planned. No email sent automatically. Mailbox not verified.
 - Existing sample report placeholder unchanged; independent report development outside current scope.
+
+## v0.7.0 approved
+- Existing Refined Serif and body stacks retained; no new fonts.
+- All eight headings use title case; use Oxford commas in series going forward.
+- No further design A/B testing required at this stage.
+
+## v0.7.0 implementation choices
+- Spell out “and” in the eight headings, consistent with the typography comparison.
+- Two-column cards through 1100px, aligned title areas on larger screens, two-column mobile navigation, direct header link to enquiry, and restrained scroll pacing.

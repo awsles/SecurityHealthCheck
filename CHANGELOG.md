@@ -1,3 +1,11 @@
+# v0.7.0 — Design refinement
+
+- Retain original fonts, artwork, theme and approved design.
+- Eight assessment headings in title case on homepage and assessment page; Oxford commas in revised public copy.
+- Refine card alignment, responsive navigation, touch targets and focus, direct enquiry access, preview dialog focus restoration, and existing scroll pacing.
+- Preserve independently developed sample report placeholder and existing interactions.
+- No external assets or dependencies added.
+
 # v0.6.0 — Content and local enquiry
 
 - Inclusive subtitle; email social engineering; ransomware defense; data protection compliance and specialist readiness copy.
