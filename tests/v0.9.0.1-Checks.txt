@@ -1,0 +1,9 @@
+Actual browser navigation to localhost and file URLs: BLOCKED_BY_ADMINISTRATOR (all 6 attempts).
+Initial data-URL fixture also blocked by browser policy; final test used iframe srcdoc only in test copy.
+External images simulated as non-image responses; actual URLs not fetched.
+PASS static: 15 exact supplied image URLs, 15 stories, all narrative italics preserved; no local thumbnails.
+PASS embedded companion fixture 320px: open, 15 entries, fallback, no overflow, Escape, close/reopen and focus restoration.
+PASS embedded companion fixture 390px: open, 15 entries, fallback, no overflow, Escape, close/reopen and focus restoration.
+PASS embedded companion fixture 768px: open, 15 entries, fallback, no overflow, Escape, close/reopen and focus restoration.
+PASS embedded companion fixture 1024px: open, 15 entries, fallback, no overflow, Escape, close/reopen and focus restoration.
+PASS embedded companion fixture 1440px: open, 15 entries, fallback, no overflow, Escape, close/reopen and focus restoration.

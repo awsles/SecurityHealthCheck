@@ -5,3 +5,9 @@ PASS: Sample report, three scripts, original Lines1.svg, and logo byte-identical
 PASS: Embedded Chromium: new image, advanced-page dialog, four cards, enquiry flow, dialog close and no horizontal overflow at 320, 390, 768, 1024, 1440px.
 
 Direct local HTTP and intercepted HTTP navigation blocked by browser administrative policy; tests executed using the self-contained HTML loaded in Chromium. Full cross-browser and WCAG 2.1 AA verification, actual email delivery, rights clearance, and production performance remain outstanding. No deployment. Historical v0.8.0 results are archived separately; existing JS and sample report verified byte-identical.
+
+## v0.9.0.1
+
+Static validation: exact 15 supplied URLs, all 15 entries and all narrative italics preserved; local links verified. Only these public files added or modified: `css/History.css`, `index.html`, `js/history-images.js`, `js/history-popup.js`, `moments-in-history.html`. No sample-report changes.
+
+Chromium: 320, 390, 768, 1024, and 1440px pass with an iframe srcdoc test fixture. Verified open/close, Escape from child frame, focus restoration, fallback links, and no horizontal overflow. Actual local/HTTP file navigation remains blocked. Remote image display not verified; supplied URLs are source pages. See v0.9.0.1-Checks.txt.

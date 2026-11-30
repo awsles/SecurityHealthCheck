@@ -1,3 +1,9 @@
+# v0.9.0.1 — The Art of Looking Closer
+
+- Add a history feature link below the specified Business Challenge narrative, opening a modal with a separate HTML page.
+- Preserve all 15 anecdotes, italics, headings, themes and reference links. Use exact external image URLs, with source-link fallback and no generated thumbnails.
+- Record user-confirmed ChatGPT origin of UnveilingGildedMechanism. No commercial or legal changes.
+
 # v0.9.0 — Advanced assessments and supporting artwork
 
 - Replace the lead supporting artwork with user-supplied UnveilingGildedMechanism.jpg (optimized from PNG); CSS selection and descriptive caption updated. Preserve source and retired photo privately.

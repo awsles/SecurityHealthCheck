@@ -615,3 +615,7 @@ Treat this README as the design source of truth until superseded by explicit use
 ## v0.4.0 implementation notes
 
 Open `START-HERE.md`. See `design/ArtworkInventory.md` for sources and rights. The single-file preview opens supporting pages in a dialog; the multi-file site uses conventional links. No server-side runtime.
+
+## v0.9.0.1: The Art of Looking Closer
+
+Link below the Business Challenge narrative opens `website/moments-in-history.html` in a modal. Source: `design/references/MomentsInHistory.md`. The private preview uses its separate companion `MomentsInHistory.html` (keep beside `SecurityHealthCheck-Preview.html`). Fifteen exact external image URLs are allowed only by the history page CSP; they point to source pages and may not display. Click source links instead. No local thumbnails generated. Publication requires a rights and privacy review. The existing hero, report, enquiry, and all other functionality are unchanged. Next planned milestone remains v0.9.1.

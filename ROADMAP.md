@@ -1,6 +1,6 @@
 # Development roadmap
 
-Current release: v0.9.0. Each release is a complete source-tree ZIP; milestone numbers may be combined and fourth-part patch versions used for corrections. No hosting or domain ownership work is in scope.
+Current release: v0.9.0.1. Each release is a complete source-tree ZIP; milestone numbers may be combined and fourth-part patch versions used for corrections. No hosting or domain ownership work is in scope.
 
 | Version | Milestone | Acceptance / output |
 |---|---|---|
@@ -18,6 +18,7 @@ Current release: v0.9.0. Each release is a complete source-tree ZIP; milestone n
 | 0.7.0–0.7.4 | Refinement | Combined in v0.7.0; title case, editorial, mobile and interaction refinement |
 | 0.8.0–0.8.6 | QA | Combined in v0.8.0; see TestResults.md for actual coverage and outstanding browser/accessibility/production checks |
 | 0.9.0 | Advanced assessments | Complete; dedicated readiness page and replacement supporting artwork |
+| 0.9.0.1 | Historical feature | Separate popup page; provisional image links |
 | 0.9.1 | Commercial and corporate details | Endorsement, pricing, scope, and contact confirmation |
 | 0.9.2+ | Legal and release QA | Approved regulatory copy, privacy and terms, claims/rights verification, release candidate and outstanding QA |
 | 1.0.0 | Production-ready package | Approved static website, assets, docs and test results; not deployment |
