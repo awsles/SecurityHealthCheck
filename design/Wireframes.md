@@ -1,3 +1,7 @@
+# v0.5.1 architecture refinement
+
+The v0.4.0 two-column architecture layout is restored: introduction and three native disclosure rows on the left, original illustrative architecture on the right (stacked at narrow widths). Narrative 14px body with bold lead-in, one open at a time, click again to close. Initial first layer open; highlight remains on collapse. No pinned or scroll-controlled selection. Other v0.5.0 features are retained. Historical descriptions below are superseded for this section.
+
 # v0.5.0 motion update
 
 The existing ten-section structure is unchanged. Risk chain is within introduction, three narrative steps and interactive diagram are within approach, phishing scenario gains answer controls, and results gain explicit 30/60/90-day milestones. Pinned A and normal-flow B are review variants only; A default is provisional.

@@ -1,3 +1,7 @@
+# v0.5.1 architecture refinement
+
+The v0.4.0 two-column architecture layout is restored: introduction and three native disclosure rows on the left, original illustrative architecture on the right (stacked at narrow widths). Narrative 14px body with bold lead-in, one open at a time, click again to close. Initial first layer open; highlight remains on collapse. No pinned or scroll-controlled selection. Other v0.5.0 features are retained. Historical descriptions below are superseded for this section.
+
 # v0.5.0 motion update
 
 Maintain all approved visual tokens. Motion is user-scroll-linked, not an endless loop. Architecture stage pins only above 900px width and at least 780px viewport height for A; B stays in flow. All descriptions remain in document flow, manual controls work without auto-follow, and reduced-motion removes pinning and animation. Risk and report emphasis is decorative and never hides content. Theme values remain in Metropolitan.css; motion mechanics are in Animations.css and motion.js.

@@ -1,4 +1,4 @@
-# Artwork provenance and licensing — v0.5.0
+# Artwork provenance and licensing — v0.5.1
 
 No stock artwork, downloaded web imagery, external icon library, or redistributed fonts is used by the active website. All assets are local. This is a provenance record, not a legal clearance opinion.
 
@@ -55,3 +55,7 @@ Installed system fonts only: Baskerville, Palatino Linotype, Book Antiqua, Palat
 
 ## v0.5.0 additions
 No new image assets, external artwork, fonts or libraries were added. The risk chain and roadmap use original HTML/CSS; the existing layer diagram is animated through CSS and JavaScript. No customer data is used. Prior asset provenance, rights conditions and hashes remain applicable.
+
+## v0.5.1
+
+No new artwork, fonts or external dependencies. Existing source assets unchanged; original architecture diagram from v0.4.0 restored.

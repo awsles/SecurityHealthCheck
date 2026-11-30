@@ -28,7 +28,7 @@
 - Supporting page drafts; no legal or commercial content finalized.
 - No downloadable sample PDF yet; HTML sample provided.
 
-- Motion comparison: A desktop pinned (provisional default), B normal page flow. Manual control and reduced motion supported. No additional assets.
+- v0.5.1: User chose restored v0.4.0 layout with compact accordion instead of either motion variant. One open at a time; repeat click closes. First open by default; retain last highlighted layer on collapse. Other motion retained.
 
 ## Pending
-- User selection of architecture motion A or B; v0.6 detailed content; v0.8 comprehensive QA; v0.9 rights, commercial/legal and endorsement review.
+- v0.6 detailed content; v0.8 comprehensive QA; v0.9 rights, commercial/legal and endorsement review.

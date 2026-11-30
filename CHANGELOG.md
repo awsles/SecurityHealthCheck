@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.5.1 — Compact architecture accordion
+- Restored v0.4.0 layout for Beneath the surface; retained all three v0.5.0 narrative passages.
+- Native single-open disclosure with compact bold lead-in, repeat-click collapse and synchronized diagram highlight. First layer open initially; highlight remains on collapse.
+- Removed architecture pinning, auto-follow, resume and comparison preview. Preserved hero, risk-chain, report and phishing interactions.
+- No new artwork, dependencies or other page content changes.
+
 ## v0.5.0 — Motion and interaction
 - Preserved approved v0.4.0 theme, imagery, layouts and service scope.
 - Added `js/motion.js`, scroll-linked hero drift, progressive architecture layer separation, risk highlights and report roadmap progression.

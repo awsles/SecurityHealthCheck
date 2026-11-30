@@ -1,5 +1,5 @@
-# Start here — v0.5.0
+# Start here — v0.5.1
 
-Open `SecurityHealthCheck-Comparison.html` to choose A (pinned desktop diagram) or B (normal flow); scroll through “Beneath the surface”. `SecurityHealthCheck-Preview.html` is the clean preview using A provisionally. On narrow/short displays the diagram uses normal flow regardless of selection. Manual layer selection pauses automatic following; select Resume to re-enable. Your browser's reduced-motion preference disables scroll animations and pinning. Try the fictional phishing scenario, then scroll to the example roadmap.
+Open `SecurityHealthCheck-Preview.html` for the standalone website. In “Beneath the surface”, select any of the three layers to expand its narrative and highlight the diagram. Selecting it again closes the narrative while retaining the highlight. Select a different layer to collapse the preceding narrative. The first layer is open initially. No temporary comparison controls remain.
 
-Extract the ZIP and open `website/index.html` for the complete source-tree website, or use the optional `tools/Start-Preview.ps1`. The standalone previews embed all local assets and supporting page content. No backend, external requests, tracking or actual enquiry submission. All previously approved visual assets preserved; rights register in `design/ArtworkInventory.md`. Next: approve A/B, then v0.6.
+Extract the ZIP and open `website/index.html` for the full source-tree site, or use `tools/Start-Preview.ps1`. Other v0.5.0 motion, phishing and report features remain unchanged. No new artwork or external dependencies. Next: v0.6 substantive content.

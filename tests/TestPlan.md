@@ -7,3 +7,6 @@ Test all four combinations of card/transition styles at 1440, 768, 390 and 320px
 
 ## v0.5.0 motion
 At 320/390/768/1440 widths test both treatments, overflow, all three layers, manual override and resume, quiz responses and reset, sample report dialog, reduced motion, no external requests or JS errors. Verify automatic layer following and no-JS fallback. Inspect screenshots and original asset identity.
+
+## v0.5.1 architecture regression
+Test exclusive disclosure, repeat-click close and reopen, keyboard controls, corresponding highlight, selection stability on scroll, no-script disclosure, reduced motion, quiz and report dialog at 320/390/768/1440px. Compare all other page content/assets against v0.5.0.
