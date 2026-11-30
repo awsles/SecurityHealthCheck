@@ -1,5 +1,5 @@
-# Start here — v0.2.3
+# Start here — v0.4.0
 
-Open `SecurityHealthCheck-Comparison.html` to compare A (sculpture first) and B (architecture first). Both use the approved hero, bordered cards and distinct transitions. Use the jump link to view the artwork and hide controls for uninterrupted browsing. `SecurityHealthCheck-Preview.html` is the clean A-default preview; `website/index.html` is the equivalent multi-file site. No network or tracking.
+Open `website/index.html` after extraction for the full multi-file site. `SecurityHealthCheck-Preview.html` is a self-contained preview; links to supporting pages open in a local dialog. All content works without an application server; no live enquiries or tracking.
 
-The architectural, office and report illustrations are provisional crops from a generated design board; the board is not the site design or factual report. Next: select supporting artwork placement and proceed to v0.2.4.
+Ten homepage sections, six supporting pages, and coordinated artwork. Read `design/ArtworkInventory.md` for origin and licensing. Private design references are not public site files. Next: v0.5.0 scroll-driven storytelling.

@@ -1,3 +1,13 @@
+# Changelog
+
+## v0.4.0 — combined v0.2.4, v0.3.0, v0.4.0
+- Architecture B chosen; CSS artwork token, photo replaced with dedicated full-size generated study.
+- Removed photo above diagram and obsolete comparison controls.
+- Ten homepage sections, six supporting pages, working links and native FAQ.
+- Eight original technical illustrations; live HTML report replaces decorative report crop.
+- Complete asset provenance and licensing register.
+- Motion and final business/legal content deferred.
+
 # v0.2.3 — Complementary artwork
 
 - Locked bordered panels and distinct section transitions.

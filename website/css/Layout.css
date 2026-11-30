@@ -43,9 +43,18 @@ nav{display:flex;gap:clamp(14px,3vw,36px);font-size:13px;color:var(--hero-muted)
 .risk-art{padding-block:0 var(--section-space)}
 .risk-art-grid{grid-template-columns:1fr 1.5fr}
 .risk-image img{aspect-ratio:3/1;object-fit:cover}
-.office-context,.report-still img{display:block;width:100%;height:auto;aspect-ratio:3.15;object-fit:cover}
-.office-context{margin-bottom:18px}
+.report-still img{display:block;width:100%;height:auto;aspect-ratio:3.15;object-fit:cover}
+
 .report-composition{min-width:0;display:grid;gap:20px}
 .report-still{margin:0 10px}
-[data-artwork="sculpture"] .study-photo,[data-artwork="sculpture"] .secondary-sculpture,[data-artwork="photo"] .study-sculpture,[data-artwork="photo"] .secondary-photo{display:none}
+
 @media(max-width:720px){.artwork-pair,.risk-art-grid{grid-template-columns:1fr}.artwork-note{order:-1}.report-still{margin:0}.artwork-feature img{aspect-ratio:16/9}.risk-image img{aspect-ratio:2.5}}
+
+/* v0.4.0 content layouts */
+.content-section{padding-block:var(--section-space)}
+.theme-lead-art{width:100%;aspect-ratio:16/9;background-size:cover;background-position:center;display:block}
+.risk-art{padding-block:clamp(32px,5vw,66px) 0}.risk-image img{aspect-ratio:16/8}
+.scenario-grid{align-items:center}.assurance-grid,.process-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:38px}.process-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+.faq-section{padding-top:0}.sub-hero{padding-block:clamp(65px,9vw,125px)}.sub-hero h1{max-width:850px}.sub-hero .lede{max-width:650px}.detail-list{display:grid;gap:28px}.detail-service{display:grid;grid-template-columns:minmax(160px,1fr) 2fr;gap:clamp(20px,4vw,54px);align-items:center;padding:25px;border:1px solid var(--line)}.detail-service img{width:100%;height:auto}.sample-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,80px);align-items:center}.prose{max-width:880px}.prose h3{margin-top:32px;margin-bottom:10px}.prose p{margin-bottom:18px}.site-footer nav{flex-wrap:wrap}
+@media(max-width:900px){.process-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.assurance-grid{grid-template-columns:1fr}.site-footer .wrap{flex-wrap:wrap}.header-inner nav{gap:12px}}
+@media(max-width:720px){.sample-grid,.detail-service{grid-template-columns:1fr}.detail-service img{max-width:360px}.risk-art-grid{grid-template-columns:1fr}.header-inner nav{gap:14px}.process-grid{grid-template-columns:1fr}.site-footer nav{width:100%}}

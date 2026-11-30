@@ -1,10 +1,10 @@
 # SecurityHealthCheck.org — Website design and production specification
 
-**Version:** 0.2.3 · Complementary artwork
-**Status:** Working visual prototype; supporting artwork placement awaiting selection.
+**Version:** 0.4.0 · Integrated visual identity, structure and artwork
+**Status:** Complete structural preview; motion, substantive content and launch QA remain.
 **Purpose:** This README is a self-contained brief for a designer, developer, or a new ChatGPT conversation. It defines the service, creative direction, content, technical requirements, production sequence and acceptance criteria. Treat explicit requirements as binding and proposed defaults as changeable pending approval.
 
-> **v0.2.3 controlling release note:** Metropolitan, Refined Serif, original Lines1.svg, supplied mark, immersive hero B, bordered cards B and distinct transitions A are approved. Main website has no review controls. Artwork comparison A/B swaps the first supporting artwork between dimensional sculpture and architectural photographic-style imagery; A is provisional. Both treatments retain the other artwork lower on the page. Generated studies are provisional; the connected-office, doorway and report still-life crops are low-resolution concepts, not final production assets. Real interactive diagram and HTML report remain authoritative, not the generated mockup. No corporate name, actual contact, pricing, privacy/terms or final regulatory wording in public prototype. No hosting or ownership work. DECISIONS.md and ROADMAP.md control subsequent development.
+> **v0.4.0 controlling release note:** Architectural photography B approved; theme-owned `--lead-supporting-image` in Metropolitan.css. Original Lines1.svg and logo preserved. Immersive hero B, bordered panels B, distinct transitions A. Remove office-context image above the architecture diagram and temporary A/B controls. Ten homepage sections and six supporting pages are now implemented. Eight original technical SVGs and dedicated generated architecture image replace provisional crops; report uses real HTML. Artwork provenance in design/ArtworkInventory.md. This controlling note supersedes historical proposed alternatives and descriptions below. No corporate endorsement, real contact, pricing, privacy/terms or final regulatory wording; hosting/ownership excluded. Next v0.5.0 motion.
 
 ## 1. Executive brief
 
@@ -599,3 +599,7 @@ After approval, use this follow-up prompt:
 ### Maintenance of this specification
 
 Treat this README as the design source of truth until superseded by explicit user decisions. Record changes in `CHANGELOG.md` and update relevant requirements, design tokens, sitemap, assets and tests together. Version each release and preserve original artwork references. Do not silently substitute a different framework, theme, logo, service scope or data collection method. Keep internal assessment methods and automation architecture out of public copy. The scope of this pack is a design and implementation specification plus candidate artwork, a working visual prototype, **not** a production release.
+
+## v0.4.0 implementation notes
+
+Open `START-HERE.md`. See `design/ArtworkInventory.md` for sources and rights. The single-file preview opens supporting pages in a dialog; the multi-file site uses conventional links. No server-side runtime.

@@ -1,6 +1,6 @@
 # Development roadmap
 
-Current release: v0.2.3. Each release is a complete source-tree ZIP; milestone numbers may be combined and fourth-part patch versions used for corrections. No hosting or domain ownership work is in scope.
+Current release: v0.4.0. Each release is a complete source-tree ZIP; milestone numbers may be combined and fourth-part patch versions used for corrections. No hosting or domain ownership work is in scope.
 
 | Version | Milestone | Acceptance / output |
 |---|---|---|
@@ -9,10 +9,10 @@ Current release: v0.2.3. Each release is a complete source-tree ZIP; milestone n
 | 0.2.0 | Theme exploration | Three comparable working treatments, typography selector, representative page sections |
 | 0.2.1 | Metropolitan consolidation | Complete; immersive B approved |
 | 0.2.2 | Visual design system | Complete; bordered B and distinct A approved |
-| 0.2.3 | Artwork concepts | Implemented; select lead supporting artwork placement |
-| 0.2.4 | Integrated visual identity | Approved hero, logo, typography, components and representative art |
-| 0.3.0–0.3.5 | Structure | Homepage skeleton, navigation, section layouts, responsive layouts, supporting templates, integration |
-| 0.4.0–0.4.6 | Artwork | Hero, connected business, risk imagery, eight assessment illustrations, diagrams, reports, asset integration |
+| 0.2.3 | Artwork concepts | Complete; architecture B approved |
+| 0.2.4 | Integrated visual identity | Combined into v0.4.0; complete |
+| 0.3.0–0.3.5 | Structure | Combined into v0.4.0; ten sections and six supporting pages |
+| 0.4.0–0.4.6 | Artwork | Combined into v0.4.0; dedicated photo, original SVGs and live diagrams/report; rights review remains |
 | 0.5.0–0.5.6 | Motion | Animation framework, hero, signature scroll sequence, risks, reports, interactive demos, refinement |
 | 0.6.0–0.6.7 | Website | Complete homepage and supporting content, sample report, assurance layout, resources, placeholder enquiry, integration |
 | 0.7.0–0.7.4 | Refinement | Consistency, content, mobile, interaction and design review |
@@ -20,4 +20,4 @@ Current release: v0.2.3. Each release is a complete source-tree ZIP; milestone n
 | 0.9.0–0.9.7+ | Final commercial and legal | Endorsement decision, pricing, scope, actual contact details, approved regulatory copy, privacy and terms, claims/rights verification, release candidate and fixes |
 | 1.0.0 | Production-ready package | Approved static website, assets, docs and test results; not deployment |
 
-Next: approve supporting artwork placement, then v0.2.4 integrated visual identity. No additional logo exploration; commercial, legal and regulatory matters deferred until v0.9.
+Next: v0.5.0 motion and interactive storytelling. No additional logo exploration; commercial, legal and regulatory matters deferred until v0.9.

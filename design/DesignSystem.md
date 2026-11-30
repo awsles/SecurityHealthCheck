@@ -1,3 +1,7 @@
+# v0.4.0 controlling update
+
+Approved immersive hero, bordered panels, distinct transitions and architectural lead. `--lead-supporting-image` in Metropolitan.css controls the lead decorative photo. No office photo above layers; eight service illustrations, live report and ten sections now implemented. Historical notes below are retained for context and are superseded where inconsistent.
+
 # Design system — v0.2.3
 
 Approved Metropolitan theme, see `../website/css/Metropolitan.css`. The remaining stylesheets govern structure, components, motion and responsive behavior.

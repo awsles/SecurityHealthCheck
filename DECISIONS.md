@@ -1,4 +1,6 @@
-# Decision record — v0.2.3
+# Decision record — v0.4.0
+
+
 
 ## Approved
 - Standalone Security Health Check identity; supplied original logo geometry and colors. No corporate name in the site; endorsement deferred to v0.9.
@@ -12,12 +14,17 @@
 
 - Assessment cards B (bordered panels) and transitions A (distinct) approved.
 
-## Pending
-- Lead supporting artwork A (sculpture, provisional) vs B (architectural photographic-style study); secondary artwork swaps correspondingly. Both media remain part of the site. No tracking.
-- Generated crops are illustrative and must be replaced by dedicated high-resolution assets for production.
-- Visual system implemented; actual font availability/licensing if later adopting a specific distributed typeface. No separate branding exploration.
-- Complementary artwork, full site structure and richer animation remain future work.
+
+- Architectural photography B leads supporting content; theme CSS owns image selection.
+- No photo above connected-business layers.
+- Combined milestones 0.2.4, 0.3.0 and 0.4.0 (option C).
+- No third-party stock artwork; all artwork sources and rights in ArtworkInventory.md.
 
 ## Implementation choices
-- Public logo filename `Logo.svg`; identical file as favicon. Original colors retained despite palette contrast. No font redistribution. No perpetual hero animation during layout comparison.
-- Alternative themes archived; not active. Existing assessment content and interactions retained.
+- Dedicated high-resolution generated architectural image replaces low-resolution crop in same direction.
+- Eight original SVG service illustrations and functional HTML report; removed report crop.
+- Supporting page drafts; no legal or commercial content finalized.
+- No downloadable sample PDF yet; HTML sample provided.
+
+## Pending
+- v0.5 motion and interactive storytelling; v0.6 detailed content; v0.8 comprehensive QA; v0.9 rights, commercial/legal and endorsement review.
