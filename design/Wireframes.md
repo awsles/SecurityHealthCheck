@@ -13,3 +13,6 @@ Approved immersive hero, bordered panels, distinct transitions and architectural
 # v0.2.3 wireframe
 
 Approved immersive hero unchanged. Business challenge plus supporting artwork/short editorial text, eight bordered assessment panels, secondary risk artwork, dark connected-business section (context image and interactive diagram), light results section (decorative report still life and actual HTML findings), dark consultation placeholder, footer. A/B swaps supporting sculpture and architectural studies. Crisp section transitions. Full structure follows v0.3.
+
+## v0.6.0
+All architecture narratives start collapsed; the first layer is highlighted. Contact uses the Metropolitan two-column local enquiry panel (single column on small screens), validated inputs, optional organization size/interests/message, direct mailto, prepared draft, copy/select fallback and reset. No new artwork.

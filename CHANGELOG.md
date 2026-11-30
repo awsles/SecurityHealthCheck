@@ -1,3 +1,11 @@
+# v0.6.0 — Content and local enquiry
+
+- Inclusive subtitle; email social engineering; ransomware defense; data protection compliance and specialist readiness copy.
+- All architecture narratives initially collapsed; retain highlight.
+- Local enquiry composer with email draft, copy/select fallback, validation and reset; direct email alternative.
+- No alternative enquiry integrations in roadmap. Advanced assessments page deferred to v0.9. Existing sample report unchanged.
+- No new artwork or external dependencies.
+
 # Changelog
 
 ## v0.5.1 — Compact architecture accordion

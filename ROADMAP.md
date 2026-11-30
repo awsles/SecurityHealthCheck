@@ -1,6 +1,6 @@
 # Development roadmap
 
-Current release: v0.5.1. Each release is a complete source-tree ZIP; milestone numbers may be combined and fourth-part patch versions used for corrections. No hosting or domain ownership work is in scope.
+Current release: v0.6.0. Each release is a complete source-tree ZIP; milestone numbers may be combined and fourth-part patch versions used for corrections. No hosting or domain ownership work is in scope.
 
 | Version | Milestone | Acceptance / output |
 |---|---|---|
@@ -14,10 +14,10 @@ Current release: v0.5.1. Each release is a complete source-tree ZIP; milestone n
 | 0.3.0–0.3.5 | Structure | Combined into v0.4.0; ten sections and six supporting pages |
 | 0.4.0–0.4.6 | Artwork | Combined into v0.4.0; dedicated photo, original SVGs and live diagrams/report; rights review remains |
 | 0.5.0–0.5.6 | Motion | Implemented in v0.5.0; architecture refined to v0.4.0-style accordion in v0.5.1 |
-| 0.6.0–0.6.7 | Website | Complete homepage and supporting content, sample report, assurance layout, resources, placeholder enquiry, integration |
+| 0.6.0–0.6.7 | Website | Implemented requested content, assurance and local enquiry builder in v0.6.0; sample report placeholder retained (independent work) |
 | 0.7.0–0.7.4 | Refinement | Consistency, content, mobile, interaction and design review |
 | 0.8.0–0.8.6 | QA | Functional, browser, accessibility, performance, security, metadata and regression testing |
-| 0.9.0–0.9.7+ | Final commercial and legal | Endorsement decision, pricing, scope, actual contact details, approved regulatory copy, privacy and terms, claims/rights verification, release candidate and fixes |
+| 0.9.0–0.9.7+ | Final commercial and legal | Endorsement decision, pricing, scope, verify contact mailbox, advanced assessments page, approved regulatory copy, privacy and terms, claims/rights verification, release candidate and fixes |
 | 1.0.0 | Production-ready package | Approved static website, assets, docs and test results; not deployment |
 
-Next: v0.6 substantive content and sample report / enquiry experience. No additional logo exploration; commercial, legal and regulatory matters deferred until v0.9.
+Next: v0.7 design refinement. Enquiry is local-only with direct email; no alternative enquiry integrations planned. No additional logo exploration; commercial, legal and regulatory matters deferred until v0.9.

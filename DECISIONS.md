@@ -1,4 +1,4 @@
-# Decision record — v0.5.0
+# Decision record — v0.6.0
 
 
 
@@ -7,7 +7,7 @@
 - Metropolitan only, with dedicated `Metropolitan.css`. Refined Serif from v0.2.0: Baskerville, Palatino Linotype, Book Antiqua, Palatino, Times New Roman, serif. Arial body.
 - Original `Lines1.svg` byte-for-byte unchanged, lead-in artwork. Complementary art to use warmth, texture and dimensionality, not solely lines or gallery subject matter.
 - Static client-side website; no runtime external dependencies; no hosting or ownership work.
-- Pricing, actual contact, privacy, terms and final regulatory wording deferred to v0.9.
+- Pricing, corporate endorsement, privacy, terms and final regulatory wording deferred to v0.9.
 - Keep releases complete and versioned; concise release summaries.
 
 - Immersive hero B approved; split hero retired from active site.
@@ -28,7 +28,13 @@
 - Supporting page drafts; no legal or commercial content finalized.
 - No downloadable sample PDF yet; HTML sample provided.
 
-- v0.5.1: User chose restored v0.4.0 layout with compact accordion instead of either motion variant. One open at a time; repeat click closes. First open by default; retain last highlighted layer on collapse. Other motion retained.
+- v0.5.1: User chose restored v0.4.0 layout with compact accordion instead of either motion variant. One open at a time; repeat click closes. All narratives initially collapsed (v0.6.0); retain last highlighted layer on collapse. Other motion retained.
 
 ## Pending
-- v0.6 detailed content; v0.8 comprehensive QA; v0.9 rights, commercial/legal and endorsement review.
+- v0.7 refinement; v0.8 comprehensive QA; v0.9 advanced assessments page, contact mailbox verification, rights, commercial/legal and endorsement review.
+
+## v0.6.0 approved
+- Inclusive hero wording; social engineering in email; ransomware defense in computers/network assessment.
+- Business assurance includes data protection compliance and separately scoped readiness.
+- Local enquiry builder plus direct mailto to enquiries@securityhealthcheck.org; no external enquiry integrations planned. No email sent automatically. Mailbox not verified.
+- Existing sample report placeholder unchanged; independent report development outside current scope.

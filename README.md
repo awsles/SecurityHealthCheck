@@ -1,10 +1,12 @@
 # SecurityHealthCheck.org — Website design and production specification
 
-**Version:** 0.5.1 · Compact architecture accordion
-**Status:** Motion prototype refined; architecture layout approved, substantive content and launch QA remain.
+**Version:** 0.6.0 · Content and local enquiry
+**Status:** Content and local enquiry experience implemented; refinement and QA remain.
 **Purpose:** This README is a self-contained brief for a designer, developer, or a new ChatGPT conversation. It defines the service, creative direction, content, technical requirements, production sequence and acceptance criteria. Treat explicit requirements as binding and proposed defaults as changeable pending approval.
 
-> **v0.5.1 controlling release note:** Restore v0.4.0 Beneath the surface composition (left controls, right diagram, stacked on mobile). Native accordion uses all three v0.5.0 narrative titles as compact bold lead-ins and retains their complete descriptive text. One narrative open at a time; click again to close; keep the last selected diagram highlight even when collapsed. Public presence initially open. No scroll-driven architecture selection or pinning; remove A/B comparison and resume controls. Preserve all other v0.5.0 functionality and artwork. Next v0.6 content. No new assets or dependencies.
+> **v0.6.0 controlling release note:** Approved wording: Cybersecurity for your business; email includes social engineering; Computers, networks & ransomware defense; business assurance includes data protection compliance and separately scoped GDPR/CCPA alignment and ISO 27001/SOC 2 readiness. All architecture narratives initially collapsed, first layer highlighted. Approved local enquiry composer and direct email link: enquiries@securityhealthcheck.org (address selected, delivery unverified). No automatic submission, external dependencies, persistence or scheduling integrations. Keep existing sample-report placeholder unchanged; actual report developed independently. Advanced assessments page deferred to v0.9. Corporate endorsement, pricing, final legal/regulatory wording deferred. Next v0.7 refinement.
+
+> **v0.5.1 historical release note (initial state superseded):** Restore v0.4.0 Beneath the surface composition (left controls, right diagram, stacked on mobile). Native accordion uses all three v0.5.0 narrative titles as compact bold lead-ins and retains their complete descriptive text. One narrative open at a time; click again to close; keep the last selected diagram highlight even when collapsed. Public presence initially open. No scroll-driven architecture selection or pinning; remove A/B comparison and resume controls. Preserve all other v0.5.0 functionality and artwork. Next v0.6 content. No new assets or dependencies.
 
 > **v0.5.0 historical release note (superseded for architecture):** v0.4.0 approved. Preserve Metropolitan, Refined Serif, original logo and Lines1, immersive hero, bordered cards, distinct section transitions, architectural supporting image and no photograph above layers. Scroll-driven three-layer architecture, restrained hero drift, risk chain, report roadmap, and local-only phishing scenario implemented. Default A (desktop pinned; normal flow on small/short screens); B normal flow is available in the separate comparison preview. Await user choice. Manual layer selection pauses auto-follow until Resume; reduced motion disables scroll animation and pinning. No new artwork or external dependencies. All corporate endorsement, actual contact, pricing, privacy/terms and regulatory wording remain deferred. Hosting/ownership excluded. Next v0.6 content, after motion choice.
 
@@ -28,10 +30,10 @@ The experience should blend the mathematical elegance of generative art with war
 | Runtime | Required | Client-side only: static HTML/CSS/JS/assets; no application server, database, serverless functions, live scans, or account login. Static HTTPS hosting is expected. |
 | Visual preferences | Required | User likes `Lines1.svg` for lead-in artwork and the warmth/feel of the supplied gallery reference. Mix generative art with depth and texture, photography and technical illustration. |
 | Theme | Approved | **Metropolitan**; Refined Serif; original Lines1.svg. Other themes are archived. |
-| Headline | Proposed | “Clarity in a connected world.” The hero subheading must identify the service as a cybersecurity assessment for smaller businesses. |
+| Headline | Proposed | “Clarity in a connected world.” Hero subtitle: “Cybersecurity for your business.” |
 | Branding | Approved visual mark | Supplied SVG symbol with Security Health Check wordmark. Corporate endorsement deferred until v0.9. Do not imply nonprofit status from `.org`. |
 | Pricing | Proposed | No published pricing initially; scope/quote through consultation. Do not invent prices, turnaround times or guarantees. |
-| Contact | Pending | Verified business email and local enquiry builder; no backend or external form service unless separately approved. |
+| Contact | Approved | Local enquiry composer and direct email to enquiries@securityhealthcheck.org; mailbox delivery verification remains pending. |
 | Locale | Proposed | International English, consistent spelling and jurisdiction-aware privacy copy. No localization at launch. |
 
 ## 2. Audience, positioning and voice
@@ -380,7 +382,7 @@ Seven questions: MFA, independent payment verification, updates, restore tests, 
 
 ### Enquiry flow (P0)
 
-Display confirmed operator email as text and direct `mailto:` link. Optional local-only enquiry composer: name, business, email, size band, services in use, short message (all non-sensitive; minimize required fields). Generate a mail draft using `encodeURIComponent`, offer a copy-to-clipboard or selectable-text fallback, and explicitly say the visitor must send it using their email application. No false “submitted” confirmation. No real data leaves the page unless the visitor chooses to send/copy it; do not save in localStorage or append to page URLs. Warn against including credentials, client data or confidential technical findings. Test long and Unicode messages; provide plain email fallback. The site cannot independently receive submissions, deliver emails, book meetings or store leads without a backend or external service. A hosted scheduling/form provider is excluded unless the user separately approves privacy and architectural implications. If address remains unknown, use a visible draft-only placeholder in prototype and fail production QA; never invent an email address.
+Display enquiries@securityhealthcheck.org as text and direct `mailto:` link; delivery verification remains pending. Approved local-only enquiry composer: name, business, email, size band, interests, short message (all non-sensitive; minimize required fields). Generate a mail draft using `encodeURIComponent`, offer a copy-to-clipboard or selectable-text fallback, and explicitly say the visitor must send it using their email application. No false “submitted” confirmation. No real data leaves the page unless the visitor chooses to send/copy it; do not save in localStorage or append to page URLs. Warn against including credentials, client data or confidential technical findings. Test long and Unicode messages; provide plain email fallback. The site cannot independently receive submissions, deliver emails, book meetings or store leads without a backend or external service. The approved route is the local composer and direct email only. Verify delivery to enquiries@securityhealthcheck.org before launch.
 
 ## 9. Front-end architecture and repository
 
@@ -507,12 +509,12 @@ Work in gated increments. The homepage and its artwork should be approved before
 | 3. Motion proof of concept | Implement hero and one connected-business scene using static HTML/CSS/JS and editable artwork. Test sticky behavior, static fallback, motion preferences and mobile performance. | Working prototype; decide on SVG vs image layers and whether a library is justified. If too expensive, simplify motion without changing core content. |
 | 4. Asset production | Create approved hero, risk images, layered technical scene, service art, report visual and social card; export responsive assets and license register. | Final approved visual set with source files, alt/crop decisions, optimized exports. |
 | 5. Homepage implementation | Implement design tokens, navigation/footer, semantic page sections, responsive layouts, approved assets, scroll transitions and demo. | Functional homepage, local preview, screenshots at desktop/tablet/mobile widths. Content readable without JS. |
-| 6. Supporting pages and interactions | Build all P0 pages, sample report/print styling, disclosures and email enquiry flow. Add metadata, sitemap, favicon, approved contact/legal text. | Complete integrated static website; no dead links, placeholders or nonfunctional CTAs. Optional questionnaire deferred unless requested. |
+| 6. Supporting pages and interactions | Build all P0 pages, disclosures and email enquiry flow; retain the existing sample report placeholder until the independently developed report is supplied. Add metadata, sitemap, favicon, approved contact/legal text. | Complete integrated static website; no dead links, placeholders or nonfunctional CTAs. Optional questionnaire deferred unless requested. |
 | 7. QA and staging | Run automated checks and manual browser/device tests, security and privacy review, performance audit, legal/content verification and user review. Configure staging headers and deployment. | Staging review link (if hosting available), test report, issue register; fix launch-blocking issues. |
 | 8. Production deployment | Confirm DNS, TLS, redirect/canonical setup, response headers, logging, rollback, deploy only `site/`, smoke-test live site and contact channel. | Approved versioned production release, release notes, deployment/rollback record. |
 | 9. Maintenance | Review enquiries and feedback; periodically test links, security headers, TLS, dependency updates, accessibility and content accuracy. | Changelog, ownership, documented review cadence; any new tracking or backend requires explicit approval. |
 
-Recommended next deliverable: **v0.2.4 integrated visual identity**, after choosing the supporting artwork placement.
+Recommended next deliverable: **v0.7.0 design refinement**.
 
 ## 14. Definition of done and test plan
 
@@ -558,10 +560,10 @@ Suggested QA tools (not mandatory runtime dependencies): W3C HTML validator, axe
 | Final creative direction | Phase 1 | Compare Metropolitan × Mineral with original Lines1 and alternate dimensional lead-in; choose based on mockups, not labels. |
 | Logo, font choices and accent palette | Phase 1 | Wordmark and Newsreader/Inter starting point. Test final contrast and license. |
 | Operator/endorsement, region and approved expertise | Before final copy | Confirm legal identity, relationship to service provider and actual credentials. Do not invent. |
-| Contact address and enquiry route | Before launch | Use verified email, client-side composer optional; third-party booking only if approved. |
+| Contact address and enquiry route | Before launch | Use enquiries@securityhealthcheck.org and the approved local composer; verify mailbox delivery before release. |
 | Commercial limits, engagement scope, turnaround and pricing | Before final copy/SOW | Keep website scope-based; confirm actual offer with service owner. |
 | Legal privacy/terms and regulatory copy | Before launch | Review against actual jurisdiction, operator and processing. No certification claim. |
-| Sample report | Phase 2/6 | Create purpose-built fictitious report; approve public content. |
+| Sample report | Phase 2/6 | Keep existing placeholder until the independently developed report is supplied and approved. |
 | Hosting/DNS/headers and deployment | Phase 7 | Choose host supporting required response headers and rollback. |
 | Artwork rights and final assets | Phase 4 | Keep supplied gallery PNG private, confirm rights of all final assets, document origins. |
 | Analytics and questionnaire | Post-launch / optional | None by default; explicit approval required. |

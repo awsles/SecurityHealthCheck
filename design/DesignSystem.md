@@ -36,3 +36,6 @@ Heading font: Baskerville, Palatino Linotype, Book Antiqua, Palatino, Times New 
 - Theme tokens and treatments in Metropolitan.css; structural layout, component styles and breakpoints in their own CSS. Risk text accompanies color. System font stack retained; no font files redistributed. Comparison uses local controls only; no data collection. Production art and motion remain deferred.
 
 Supporting artwork: warm bronze/graphite dimensional sculpture, architectural photographic-style metaphors, office context and report still life. A/B placement is provisional, not a new theme.
+
+## v0.6.0
+All architecture narratives start collapsed; the first layer is highlighted. Contact uses the Metropolitan two-column local enquiry panel (single column on small screens), validated inputs, optional organization size/interests/message, direct mailto, prepared draft, copy/select fallback and reset. No new artwork.

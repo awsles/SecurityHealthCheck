@@ -1,5 +1,3 @@
-# Start here — v0.5.1
+# Start here — v0.6.0
 
-Open `SecurityHealthCheck-Preview.html` for the standalone website. In “Beneath the surface”, select any of the three layers to expand its narrative and highlight the diagram. Selecting it again closes the narrative while retaining the highlight. Select a different layer to collapse the preceding narrative. The first layer is open initially. No temporary comparison controls remain.
-
-Extract the ZIP and open `website/index.html` for the full source-tree site, or use `tools/Start-Preview.ps1`. Other v0.5.0 motion, phishing and report features remain unchanged. No new artwork or external dependencies. Next: v0.6 substantive content.
+Open `SecurityHealthCheck-Preview.html` for the standalone preview, or `website/index.html` for the multi-file site. Select “Arrange a consultation” to prepare an enquiry locally. The draft opens in your email app only if you choose that action; nothing is sent automatically. Copy/select fallback and direct email are available. The selected mailbox has not been delivery-tested. All architecture narratives start collapsed. Existing sample report is a placeholder. Next: v0.7 refinement.
