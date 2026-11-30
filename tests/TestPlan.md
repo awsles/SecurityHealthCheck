@@ -16,3 +16,11 @@ Verify initial accordion collapse, highlight/toggle behavior, exact requested co
 
 ## v0.7.0
 Verify exact eight headings on both pages, unchanged typography tokens and artwork, responsive grid and mobile header, no overflow, direct enquiry link, existing interactions, reduced motion and no-script fallback. Preserve sample report source unchanged. Full QA scheduled for v0.8.
+
+## v0.8.0 technical QA
+
+- Verify original shield artwork and all four quiz responses, bold Correct. only for independent callback, answer-change/reset behavior, and domain-spoofing feedback.
+- Check local page/fragment/asset resolution, JavaScript syntax, SVG safety, metadata and noindex.
+- Test embedded preview at six widths, keyboard skip/disclosure, reduced motion, no-JS fallbacks, all supporting page layouts, and enquiry encoding/copy/reset.
+- Attempt separate source-file HTTP and file browser navigation; record blockers explicitly.
+- Sample solid palette contrast and measure uncompressed asset budgets; full WCAG, cross-browser, network performance, and production header checks remain release gates.

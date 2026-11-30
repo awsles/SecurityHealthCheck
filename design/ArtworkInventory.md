@@ -11,7 +11,7 @@ No stock artwork, downloaded web imagery, external icon library, or redistribute
 | assets/artwork/HiddenVulnerabilities.webp | Generated in this conversation 2026-11-30 via ChatGPT image generation; generation ID `f2de89f1-3248-4d5c-81ef-1eb3c2e981fb`; source `design/references/ArchitecturalStudy-original.png`; converted to WebP | Generated output terms below; fictional interior, not stock photography. |
 | assets/artwork/ConnectedSculpture.webp | v0.2.3 ChatGPT generated image, generation ID `1e62bba2-3e3b-41f3-9386-07314c442adf`; original upload `a_high_end_abstract_3d_generative_style_scene_with.png`; converted to 1600px WebP | Generated output terms below. |
 | assets/artwork/Assessment-Email.svg | Original SVG authored in v0.4.0 for this project; no external icon paths | Generated output terms below; editable source included. |
-| assets/artwork/Assessment-Website.svg | Original SVG authored in v0.4.0 for this project; no external icon paths | Generated output terms below; editable source included. |
+| assets/artwork/Assessment-Website.svg | Original SVG authored in v0.4.0, with an original shield/check emblem replacing the circular motif in v0.8.0; no external icon paths | Generated output terms below; editable source included. |
 | assets/artwork/Assessment-Identity.svg | Original SVG authored in v0.4.0 for this project; no external icon paths | Generated output terms below; editable source included. |
 | assets/artwork/Assessment-Cloud.svg | Original SVG authored in v0.4.0 for this project; no external icon paths | Generated output terms below; editable source included. |
 | assets/artwork/Assessment-Devices.svg | Original SVG authored in v0.4.0 for this project; no external icon paths | Generated output terms below; editable source included. |
@@ -46,7 +46,7 @@ Installed system fonts only: Baskerville, Palatino Linotype, Book Antiqua, Palat
 - `assets/artwork/Assessment-Fraud.svg`: `a9cec7f7847422ba7c9717685599f87705975e01adb6e75692ef480d56393abe`
 - `assets/artwork/Assessment-Identity.svg`: `a048ba6909be7e2e10025b5149f7c264721c659b8947e54dd2367bec984e5bd9`
 - `assets/artwork/Assessment-Readiness.svg`: `7ce149d54664063746beae5d9823f3e511065c70673e56e65379681b671ca2de`
-- `assets/artwork/Assessment-Website.svg`: `ca245a03459a1ff7d8d44c70a58e512a4dc3404882f622407dfe658e50217dc9`
+- `assets/artwork/Assessment-Website.svg`: `3b82c57d047af63b7bdc10d33c39b82278d255df05ba4b620e0abc841de21835`
 - `assets/artwork/ConnectedSculpture.webp`: `b9bc188fdb4a2cbb340746755918e1916609dd58546ca4a91620484424869a55`
 - `assets/artwork/HiddenVulnerabilities.webp`: `5cef7b36131f70c45f87ae962e47e150556baf437318c45b8daaf7a940c5b1b0`
 - `assets/artwork/Lines1.svg`: `6271c8920a183dfffe47779a214d0dfe16d940be490f0f61a71fef1c654de6cf`
@@ -59,3 +59,6 @@ No new image assets, external artwork, fonts or libraries were added. The risk c
 ## v0.5.1
 
 No new artwork, fonts or external dependencies. Existing source assets unchanged; original architecture diagram from v0.4.0 restored.
+
+## v0.8.0
+Original shield geometry authored for this release; no external assets or libraries. All other active artwork is byte-identical to v0.7.0.

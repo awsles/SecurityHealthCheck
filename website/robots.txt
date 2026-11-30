@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+# Pre-production: HTML noindex,nofollow remains active.
+# Do not submit a sitemap until the release is approved.

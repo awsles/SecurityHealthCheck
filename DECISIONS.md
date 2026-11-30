@@ -47,3 +47,10 @@
 ## v0.7.0 implementation choices
 - Spell out “and” in the eight headings, consistent with the typography comparison.
 - Two-column cards through 1100px, aligned title areas on larger screens, two-column mobile navigation, direct header link to enquiry, and restrained scroll pacing.
+
+## v0.8.0 approved
+- Website and Internet shield; four quiz choices; correct feedback bold.
+- Latest major browser families targeted, desktop and mobile; WCAG 2.1 AA target; preserve approved design.
+- Local enquiry only; enquiries@securityhealthcheck.org unchanged; no scheduling or external form integration.
+- Conservative metadata; pre-production noindex retained. No hosting or domain ownership work.
+- Sample report unchanged; advanced assessments, commercial and legal items deferred to v0.9.

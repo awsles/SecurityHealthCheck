@@ -127,3 +127,14 @@ nav{font-size:14px}
 .enquiry-panel select:focus-visible,.enquiry-panel input[type=checkbox]:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
 .enquiry-panel fieldset label{min-height:44px;cursor:pointer}
 .section-link a:hover,.a-link:hover{text-decoration-thickness:2px}
+
+/* v0.8.0 targeted accessibility corrections using existing Metropolitan tokens. */
+.enquiry-panel input:not([type=checkbox]),.enquiry-panel select,.enquiry-panel textarea{border-color:var(--walnut)}
+.enquiry-panel input::placeholder,.enquiry-panel textarea::placeholder{color:var(--muted);opacity:1}
+.enquiry-panel [data-enquiry-status]:empty{display:block;min-height:0;margin:0;padding:0}
+.site-footer nav a,.site-footer .wrap>a:not(.wordmark){text-decoration:underline;text-underline-offset:3px}
+.dark-surface .section-link a{color:var(--hero-accent)}
+.diagram-layer:not(.active) text{opacity:1}
+
+.diagram-layer:not(.active){opacity:1}
+.diagram-layer:not(.active) .plane,.diagram-layer:not(.active) .edge,.diagram-layer:not(.active) .nodes{opacity:.52}

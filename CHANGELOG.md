@@ -1,3 +1,12 @@
+# v0.8.0 — Technical QA
+
+- Original shield replaces circular motif in Website and Internet artwork.
+- Four quiz choices; bold Correct., domain-specific feedback, stale feedback reset, accessible live region.
+- Stronger field boundaries, keyboard skip target, persistent status, inactive diagram labels, footer link cues.
+- Draft per-page descriptions/social metadata and private sitemap; noindex retained. Restrictive source and preview CSP; no network or form submission.
+- Existing sample-report.html preserved byte-for-byte. Existing font, theme, layouts, and all other artwork preserved.
+- Security, accessibility, browser, functional, and performance checks documented with actual scope and limitations.
+
 # v0.7.0 — Design refinement
 
 - Retain original fonts, artwork, theme and approved design.

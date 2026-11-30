@@ -10,3 +10,6 @@
 .fraud-quiz{margin-top:18px;padding-top:14px;border-top:1px solid var(--line)}.fraud-quiz fieldset{padding:0;margin:0;border:0;min-width:0}.fraud-quiz legend{font-weight:700;margin-bottom:8px}.fraud-quiz label{display:flex;align-items:flex-start;gap:10px;padding:9px 0;font-size:14px;cursor:pointer;min-height:44px}.fraud-quiz input{accent-color:var(--accent);margin-top:5px;flex-shrink:0}.fraud-quiz input:focus-visible{outline:3px solid var(--focus);outline-offset:3px}.quiz-actions{display:flex;flex-wrap:wrap;align-items:center;gap:18px;margin-top:12px}#fraud-feedback{padding:12px 14px;margin-top:14px;border-left:3px solid var(--accent);background:var(--paper2);font-size:14px}#fraud-feedback.correct{border-left-color:var(--risk-good)}#fraud-feedback.caution{border-left-color:var(--risk-medium)}
 @media(max-width:900px){.risk-chain-grid{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.risk-node,.roadmap-details li{border-color:var(--line)}.report-bars i,.hero-art .art{transform:none!important}}
+
+/* Keep an empty live region in the accessibility tree for feedback announcements. */
+#fraud-feedback:empty{padding:0;margin:0;border:0;background:none}
