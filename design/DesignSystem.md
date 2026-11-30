@@ -1,4 +1,4 @@
-# Design system — v0.2.2
+# Design system — v0.2.3
 
 Approved Metropolitan theme, see `../website/css/Metropolitan.css`. The remaining stylesheets govern structure, components, motion and responsive behavior.
 
@@ -19,6 +19,8 @@ Heading font: Baskerville, Palatino Linotype, Book Antiqua, Palatino, Times New 
 - H1: 54–82px desktop; 44–56px narrow mobile (responsive overrides); H2: 37–60px; H3 service headings: 23–28px, Refined Serif. Body: Arial/Helvetica 16px/1.65; service body 15px/1.6; navigation and buttons 14px; service disclosure 13px.
 - Heading line-height 1.08; tracking −0.045em (service headings −0.035em). Section spacing 72–120px; introductory and assessment sections have smaller adjacent padding. Max width 1320px. Assessment grid 4/2/1 columns (single at ≤560px).
 - Buttons ≥48px height, 3px radius; diagram/disclosure controls ≥44px; visible keyboard focus.
-- A editorial cards: transparent, top rule and open gaps. B panels: light fill #FAF6EF, fine border and 4px corners. A is provisional default.
-- A distinct transitions: abrupt surface boundary. B graduated: 42px blend from previous background into next, with text outside transition. A is provisional default.
+- A editorial cards: transparent, top rule and open gaps. B panels: light fill #FAF6EF, fine border and 4px corners. B is approved for cards. 
+- A distinct transitions: abrupt surface boundary. B graduated: 42px blend from previous background into next, with text outside transition. A is approved for section transitions.
 - Theme tokens and treatments in Metropolitan.css; structural layout, component styles and breakpoints in their own CSS. Risk text accompanies color. System font stack retained; no font files redistributed. Comparison uses local controls only; no data collection. Production art and motion remain deferred.
+
+Supporting artwork: warm bronze/graphite dimensional sculpture, architectural photographic-style metaphors, office context and report still life. A/B placement is provisional, not a new theme.

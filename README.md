@@ -1,10 +1,10 @@
 # SecurityHealthCheck.org — Website design and production specification
 
-**Version:** 0.2.2 · Visual design system
-**Status:** Working visual prototype; hero composition awaiting selection.
+**Version:** 0.2.3 · Complementary artwork
+**Status:** Working visual prototype; supporting artwork placement awaiting selection.
 **Purpose:** This README is a self-contained brief for a designer, developer, or a new ChatGPT conversation. It defines the service, creative direction, content, technical requirements, production sequence and acceptance criteria. Treat explicit requirements as binding and proposed defaults as changeable pending approval.
 
-> **v0.2.2 controlling release note:** Metropolitan, Refined Serif, original Lines1.svg, supplied unmodified mark and immersive hero B are approved. `website/index.html` is the sole active layout; its theme is `website/css/Metropolitan.css`. Use the self-contained Preview or Comparison HTML; the comparison has independent A/B controls for editorial vs bordered assessment cards and distinct vs graduated section boundaries. Editorial/distinct are provisional defaults, not approved. No company name, actual contact details, pricing, privacy/terms or final regulatory wording in the public prototype. Hosting and domain ownership are outside scope. This release note and DECISIONS.md, ROADMAP.md and design/DesignSystem.md take precedence over historical design alternatives below. Complementary artwork, full site structure and advanced animation are future milestones.
+> **v0.2.3 controlling release note:** Metropolitan, Refined Serif, original Lines1.svg, supplied mark, immersive hero B, bordered cards B and distinct transitions A are approved. Main website has no review controls. Artwork comparison A/B swaps the first supporting artwork between dimensional sculpture and architectural photographic-style imagery; A is provisional. Both treatments retain the other artwork lower on the page. Generated studies are provisional; the connected-office, doorway and report still-life crops are low-resolution concepts, not final production assets. Real interactive diagram and HTML report remain authoritative, not the generated mockup. No corporate name, actual contact, pricing, privacy/terms or final regulatory wording in public prototype. No hosting or ownership work. DECISIONS.md and ROADMAP.md control subsequent development.
 
 ## 1. Executive brief
 
@@ -508,7 +508,7 @@ Work in gated increments. The homepage and its artwork should be approved before
 | 8. Production deployment | Confirm DNS, TLS, redirect/canonical setup, response headers, logging, rollback, deploy only `site/`, smoke-test live site and contact channel. | Approved versioned production release, release notes, deployment/rollback record. |
 | 9. Maintenance | Review enquiries and feedback; periodically test links, security headers, TLS, dependency updates, accessibility and content accuracy. | Changelog, ownership, documented review cadence; any new tracking or backend requires explicit approval. |
 
-Recommended next deliverable: **v0.2.3 complementary artwork concepts**, after selecting card and transition treatments in v0.2.2.
+Recommended next deliverable: **v0.2.4 integrated visual identity**, after choosing the supporting artwork placement.
 
 ## 14. Definition of done and test plan
 

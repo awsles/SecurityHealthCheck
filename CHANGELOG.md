@@ -1,3 +1,13 @@
+# v0.2.3 — Complementary artwork
+
+- Locked bordered panels and distinct section transitions.
+- Added dimensional sculpture, architectural vulnerability study, connected-office context and report still-life study.
+- Preserved actual logo, hero, live technical diagram and sample report.
+- Added standalone A/B artwork placement comparison (A provisional).
+- Photographic-style crops are preliminary, not production art.
+
+---
+
 # v0.2.2 — Visual design system
 
 - Consolidated approved immersive hero; removed active split variant.

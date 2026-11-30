@@ -34,3 +34,18 @@ nav{display:flex;gap:clamp(14px,3vw,36px);font-size:13px;color:var(--hero-muted)
 .section-head{margin-bottom:clamp(32px,4vw,52px)}
 .header-inner{padding-block:22px}
 .site-footer .wrap{padding-block:28px}
+
+/* v0.2.3 visual studies — no change to the approved hero. */
+.artwork-pair,.risk-art-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:clamp(24px,5vw,74px);align-items:center}
+.artwork-pair{margin-top:clamp(38px,6vw,80px)}
+.artwork-feature img,.risk-image img{width:100%;height:auto;aspect-ratio:16/7;object-fit:cover;display:block}
+.artwork-note h3,.risk-art h3{margin-bottom:14px;font-size:clamp(28px,3vw,42px)}
+.risk-art{padding-block:0 var(--section-space)}
+.risk-art-grid{grid-template-columns:1fr 1.5fr}
+.risk-image img{aspect-ratio:3/1;object-fit:cover}
+.office-context,.report-still img{display:block;width:100%;height:auto;aspect-ratio:3.15;object-fit:cover}
+.office-context{margin-bottom:18px}
+.report-composition{min-width:0;display:grid;gap:20px}
+.report-still{margin:0 10px}
+[data-artwork="sculpture"] .study-photo,[data-artwork="sculpture"] .secondary-sculpture,[data-artwork="photo"] .study-sculpture,[data-artwork="photo"] .secondary-photo{display:none}
+@media(max-width:720px){.artwork-pair,.risk-art-grid{grid-template-columns:1fr}.artwork-note{order:-1}.report-still{margin:0}.artwork-feature img{aspect-ratio:16/9}.risk-image img{aspect-ratio:2.5}}

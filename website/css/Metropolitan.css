@@ -26,13 +26,10 @@
   --diagram-node: #c8b599;
   --diagram-label: #f2e9dc;
 }
-/* A: editorial typography, open space and hairline rules. B: discrete panels. */
-[data-cards="editorial"] .services {background:transparent;border:0;gap:var(--card-gap);}
-[data-cards="editorial"] .service {background:transparent;border-top:1px solid var(--line);padding:22px 0 13px;}
-[data-cards="panels"] .services {background:transparent;border:0;gap:clamp(12px,1.4vw,20px);}
-[data-cards="panels"] .service {background:var(--panel-background);border:1px solid var(--line);border-radius:var(--panel-radius);padding:var(--card-padding);}
-/* A: crisp boundaries (default). B: a shallow gradient between sections; never behind text. */
-[data-transitions="soft"] .intro {background:linear-gradient(to bottom,var(--dark) 0,var(--paper) var(--transition-depth),var(--paper) 100%);}
-[data-transitions="soft"] .approach,[data-transitions="soft"] .closing {background:linear-gradient(to bottom,var(--paper) 0,var(--dark) var(--transition-depth),var(--dark) 100%);}
-[data-transitions="soft"] .results,[data-transitions="soft"] .site-footer {background:linear-gradient(to bottom,var(--dark) 0,var(--paper) var(--transition-depth),var(--paper) 100%);}
-[data-transitions="soft"] .site-footer .wrap {padding-top:calc(var(--transition-depth) + 24px);}
+
+/* Approved bordered panels; crisp light/dark boundaries. */
+[data-cards="panels"] .services{background:transparent;border:0;gap:clamp(12px,1.4vw,20px)}
+[data-cards="panels"] .service{background:var(--panel-background);border:1px solid var(--line);border-radius:var(--panel-radius);padding:var(--card-padding)}
+/* Artwork studies share the Metropolitan palette and restrained captions. */
+.artwork-feature figcaption,.report-still figcaption{font-size:11px;letter-spacing:.07em;color:var(--muted);margin-top:8px}
+.artwork-note p:not(.eyebrow),.risk-art p:not(.eyebrow){color:var(--muted)}

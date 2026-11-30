@@ -1,7 +1,5 @@
-# Start here — v0.2.2
+# Start here — v0.2.3
 
-Open `SecurityHealthCheck-Comparison.html` to compare assessment cards (A editorial/B bordered) and section transitions (A distinct/B graduated). Toggle independently and use the jump links. No network, visitor tracking or persistence. Hide the controls for uninterrupted viewing.
+Open `SecurityHealthCheck-Comparison.html` to compare A (sculpture first) and B (architecture first). Both use the approved hero, bordered cards and distinct transitions. Use the jump link to view the artwork and hide controls for uninterrupted browsing. `SecurityHealthCheck-Preview.html` is the clean A-default preview; `website/index.html` is the equivalent multi-file site. No network or tracking.
 
-`SecurityHealthCheck-Preview.html` is the clean standalone preview. `website/index.html` is the equivalent multi-file source. Both use the approved immersive hero, Metropolitan palette, Refined Serif stack, supplied mark and original Lines1.svg. A/A is provisional. No server-side execution; optional local static preview launcher remains available.
-
-Next: choose card and transition treatments, then develop complementary artwork in v0.2.3. Commercial and legal details remain deferred. See tests/TestResults.md for actual validation.
+The architectural, office and report illustrations are provisional crops from a generated design board; the board is not the site design or factual report. Next: select supporting artwork placement and proceed to v0.2.4.

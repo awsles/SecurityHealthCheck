@@ -1,3 +1,3 @@
-# v0.2.2 wireframe
+# v0.2.3 wireframe
 
-Approved immersive hero: header with supplied mark and wordmark; artwork behind headline and dark gradient, artwork below text on mobile. Then business challenge, eight assessment areas, interactive connected-business diagram, illustrative findings/roadmap, consultation placeholder and footer. Card A open editorial grid with top rules; B individual light bordered panels. Transition A hard color boundaries; B short gradients into the destination surface before content. Identical content and hero in all combinations. Desktop four columns, tablet two, narrow mobile one. Comparison controls only in standalone review HTML. Full homepage and supporting pages follow v0.3.
+Approved immersive hero unchanged. Business challenge plus supporting artwork/short editorial text, eight bordered assessment panels, secondary risk artwork, dark connected-business section (context image and interactive diagram), light results section (decorative report still life and actual HTML findings), dark consultation placeholder, footer. A/B swaps supporting sculpture and architectural studies. Crisp section transitions. Full structure follows v0.3.

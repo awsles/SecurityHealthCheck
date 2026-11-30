@@ -1,4 +1,4 @@
-# Decision record — v0.2.2
+# Decision record — v0.2.3
 
 ## Approved
 - Standalone Security Health Check identity; supplied original logo geometry and colors. No corporate name in the site; endorsement deferred to v0.9.
@@ -10,8 +10,11 @@
 
 - Immersive hero B approved; split hero retired from active site.
 
+- Assessment cards B (bordered panels) and transitions A (distinct) approved.
+
 ## Pending
-- Assessment cards: A editorial (provisional default) vs B bordered panels. Section transitions: A distinct (provisional default) vs B graduated. Independent local comparison controls; no tracking.
+- Lead supporting artwork A (sculpture, provisional) vs B (architectural photographic-style study); secondary artwork swaps correspondingly. Both media remain part of the site. No tracking.
+- Generated crops are illustrative and must be replaced by dedicated high-resolution assets for production.
 - Visual system implemented; actual font availability/licensing if later adopting a specific distributed typeface. No separate branding exploration.
 - Complementary artwork, full site structure and richer animation remain future work.
 
