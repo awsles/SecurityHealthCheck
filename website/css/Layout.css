@@ -1,0 +1,28 @@
+.wrap{max-width:var(--max);margin:auto;padding-inline:var(--pad)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:30px;padding-block:25px;border-bottom:1px solid var(--hero-line)}
+nav{display:flex;gap:clamp(14px,3vw,36px);font-size:13px;color:var(--hero-muted)}
+.hero{overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:clamp(24px,4vw,66px);min-height:570px;padding-block:clamp(45px,6vw,95px)}
+.hero-foot{display:flex;justify-content:space-between;border-top:1px solid var(--hero-line);padding-block:17px;color:var(--hero-muted);font-size:11px;letter-spacing:.07em}
+.intro,.assessment,.approach,.results,.closing{padding-block:clamp(64px,8vw,116px)}
+.intro{padding-bottom:50px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,6vw,90px);align-items:start}
+.assessment{padding-top:38px}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:30px;border-top:1px solid var(--line);padding-top:36px;margin-bottom:34px}
+.services{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.approach-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,7vw,100px);align-items:center}
+.results-grid{align-items:center}
+.closing{text-align:center}
+.closing .wrap{display:flex;align-items:center;flex-direction:column}
+.site-footer .wrap{display:flex;justify-content:space-between;padding-block:24px;color:var(--muted);font-size:12px}
+/* Shared structure; only the hero composition differs between previews. */
+.hero-grid{position:relative;min-height:600px;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.hero-copy{position:relative;z-index:2;min-width:0}
+.hero-art{min-width:0}
+html[data-hero="immersive"] .hero-grid{display:grid;grid-template-columns:1fr;isolation:isolate;min-height:660px;align-content:center}
+html[data-hero="immersive"] .hero-copy{max-width:620px}
+html[data-hero="immersive"] .hero-art{position:absolute;inset:0;z-index:-1;overflow:hidden}
+html[data-hero="immersive"] .hero-art::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--hero-bg) 1%,rgba(36,35,33,.96) 22%,rgba(36,35,33,.85) 38%,rgba(36,35,33,.38) 60%,transparent 86%);pointer-events:none}
+html[data-hero="immersive"] .art-frame{height:100%;aspect-ratio:auto;overflow:hidden}
+html[data-hero="immersive"] .art{width:100%;height:100%;object-fit:cover;object-position:70% center;opacity:.93;transform:none;animation:none}
+

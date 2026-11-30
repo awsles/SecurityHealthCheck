@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 650" role="img" aria-labelledby="t d">
+<title id="t">Architectural still life</title><desc id="d">A warm-lit sculptural arrangement of stone, bronze and a smoked glass sphere, with dramatic diagonal shadows.</desc>
+<defs>
+ <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#473c31"/><stop offset=".48" stop-color="#a18869"/><stop offset="1" stop-color="#d9bea0"/></linearGradient>
+ <linearGradient id="floor" x1="0" y1="0" x2=".85" y2="1"><stop stop-color="#a98c6b"/><stop offset="1" stop-color="#514338"/></linearGradient>
+ <linearGradient id="stone" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f0d6af"/><stop offset=".55" stop-color="#bfa37d"/><stop offset="1" stop-color="#846d52"/></linearGradient>
+ <linearGradient id="bronze" x1="0" y1="0" x2="1" y2=".8"><stop stop-color="#3b2922"/><stop offset=".23" stop-color="#a66d42"/><stop offset=".46" stop-color="#efd3a1"/><stop offset=".67" stop-color="#966340"/><stop offset="1" stop-color="#332921"/></linearGradient>
+ <radialGradient id="glass" cx=".3" cy=".24" r=".82"><stop stop-color="#dfcdb5" stop-opacity=".95"/><stop offset=".19" stop-color="#a89477"/><stop offset=".55" stop-color="#746b5a"/><stop offset=".84" stop-color="#3c352e"/><stop offset="1" stop-color="#211f1c"/></radialGradient>
+ <filter id="shadow"><feGaussianBlur stdDeviation="16"/></filter>
+ <filter id="soft"><feGaussianBlur stdDeviation="5"/></filter>
+ <filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="3" stitchTiles="stitch"/></filter>
+ <clipPath id="arch"><path d="M151 465V198a129 129 0 0 1 258 0v267h-72V198a57 57 0 0 0-114 0v267Z"/></clipPath>
+</defs>
+<rect width="800" height="650" fill="url(#wall)"/><path d="M0 475H800V650H0Z" fill="url(#floor)"/>
+<path d="M0 0H160L613 475H463Z" fill="#211e1a" opacity=".36" filter="url(#soft)"/>
+<path d="M234 0H290L744 475H687Z" fill="#2e2721" opacity=".25" filter="url(#soft)"/>
+<path d="M0 0H68L511 475H0Z" fill="#231e19" opacity=".25"/>
+<ellipse cx="408" cy="537" rx="268" ry="54" fill="#2d241d" opacity=".62" filter="url(#shadow)"/>
+<path d="M87 464L517 464 674 526 243 526Z" fill="#d4b991"/>
+<path d="M87 464L243 526V598L87 538Z" fill="#8c7258"/>
+<path d="M243 526H674V598H243Z" fill="url(#stone)"/>
+<path d="M171 460V194a129 129 0 0 1 258 0v266h-72V194a57 57 0 0 0-114 0v266Z" fill="#77604a"/>
+<path d="M151 465V198a129 129 0 0 1 258 0v267h-72V198a57 57 0 0 0-114 0v267Z" fill="url(#stone)"/>
+<g clip-path="url(#arch)" opacity=".2"><path d="M130 130L420 410M130 155L420 435M130 205L420 485" stroke="#8a745c" stroke-width="2"/><rect x="140" y="60" width="290" height="420" filter="url(#grain)" opacity=".16"/></g>
+<ellipse cx="463" cy="480" rx="129" ry="23" fill="#30241e" opacity=".75" filter="url(#soft)"/>
+<path d="M329 474C365 387 440 360 491 288S509 151 459 114c102 17 140 106 92 201-44 86-112 104-149 159Z" fill="url(#bronze)" stroke="#c6a175" stroke-width="1"/>
+<path d="M349 471C395 389 455 369 504 295S528 169 484 134" fill="none" stroke="#efd0a5" stroke-opacity=".65" stroke-width="2"/>
+<ellipse cx="555" cy="486" rx="92" ry="23" fill="#2b2119" opacity=".7" filter="url(#soft)"/>
+<circle cx="550" cy="402" r="82" fill="url(#glass)" stroke="#a89376" stroke-width="1"/>
+<ellipse cx="526" cy="363" rx="30" ry="11" transform="rotate(-36 526 363)" fill="#f9e9cc" opacity=".46" filter="url(#soft)"/>
+<path d="M482 431Q551 465 615 429" stroke="#ddc3a0" stroke-opacity=".22" fill="none" stroke-width="2"/>
+<rect width="800" height="650" filter="url(#grain)" opacity=".055"/>
+</svg>

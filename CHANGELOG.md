@@ -1,0 +1,22 @@
+# v0.2.1 — Metropolitan consolidation
+
+- Applied approved Metropolitan palette and Refined Serif system stack.
+- Integrated the supplied logo unchanged in header, footer and favicon. No corporate name in public content or filenames.
+- Preserved original Lines1.svg unchanged; archived other theme studies and removed Design Studio controls.
+- Split stylesheets into Metropolitan, Base, Layout, Components, Animations and Responsive.
+- Added A split hero and B immersive hero; separate standalone previews and mobile/desktop screenshots. No tracking.
+- Preserved eight service disclosures, layer diagram, report and enquiry placeholder. Reduced-motion support remains; continuous hero motion deferred.
+- Updated decisions, design documentation and roadmap. Chromium inlined preview smoke tests passed; direct file navigation blocked by environment. No production release or cross-browser audit.
+
+---
+
+# Changelog
+
+## v0.2.0 — creative prototype
+- Three switchable themes with common headline, content and section structure.
+- Three heading typography treatments; provisional wordmark and mark.
+- Original Lines1.svg used as lead-in in A; folded ribbon SVG in B; original warm architectural still life SVG in C.
+- Light content and dark technical sections, eight expandable assessment cards, interactive layer visualization, fictitious report, placeholder consultation CTA.
+- Responsive CSS, reduced-motion handling, native keyboard-accessible controls, no external runtime dependencies.
+- Included standalone preview, separate source files, reference pack, screenshots, roadmap, decision record and test report.
+- Deferred full motion storytelling, finished photography, production artwork, supporting pages and final commercial/legal material.

@@ -1,0 +1,3 @@
+# v0.2.1 wireframe
+
+A: header with supplied brandmark and text wordmark; two-column hero, text left and original artwork right. B: identical header/content; full hero artwork behind text with a dark gradient. Both use a scroll cue, then business challenge, eight assessment cards, interactive connected-business diagram, illustrative findings and roadmap, consultation placeholder and footer. At narrow widths, text and artwork stack or artwork is positioned below text in B. No studio controls. All remaining layout and content are held constant for the comparison. Full homepage and supporting pages follow v0.3.

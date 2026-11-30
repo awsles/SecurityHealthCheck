@@ -1,0 +1,6 @@
+/* Approved Metropolitan visual tokens; Refined Serif system stack. */
+:root{color-scheme:light;--dark:#242321;--dark2:#302d29;--paper:#f5f0e7;--paper2:#eae3d7;--ink:#282623;--muted:#625c53;--gold:#c29a65;--accent:#775338;--line:#d7cdbd;--hero-bg:#242321;--hero-text:#f5f0e7;--hero-muted:#c9c1b3;--hero-line:#4c473f;--hero-accent:#d1ae7f;--title:"Baskerville","Palatino Linotype","Book Antiqua",Palatino,"Times New Roman",serif;--body:Arial,Helvetica,sans-serif;--walnut:#806047;--warm-grey:#aaa69b;--cordovan:#79443c;--focus:#b97438;--button-ink:#211e1a;--dark-muted:#d3cbc0;--art-glow:#37332d;--diagram-divider:#706659;--report-paper:#fffefa;--report-ink:#252321;--report-line:#d9d3c9;--risk-high:#963f38;--risk-good:#386c52;--risk-review:#62666a;--risk-medium:#845914}
+.hero-surface{background:var(--hero-bg);color:var(--hero-text)}
+.dark-surface{background:var(--dark);color:var(--paper)}
+.light-surface{background:var(--paper);color:var(--ink)}
+.art-frame{background:radial-gradient(ellipse at 45% 50%,var(--art-glow) 0%,var(--hero-bg) 76%)}

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="58" viewBox="0 0 40 58" version="1.1">
+  <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+    <g id="Group">
+      <g id="brandmark">
+        <rect id="Rectangle" fill="#3A0CA3" x="12.9819968" y="12" width="12.9819968" height="34"/>
+        <polygon id="Rectangle-Copy-3" fill="#7209B7" points="25.9639936 0 25.9639936 12 12.9819968 12"/>
+        <polygon id="Rectangle-Copy-4" fill="#3F37C9" transform="translate(19.472995, 52.000000) rotate(-180.000000) translate(-19.472995, -52.000000)" points="25.9639936 46 25.9639936 58 12.9819968 58"/>
+        <polygon id="Rectangle-Copy" fill="#4CC9F0" points="25.9639936 12 38.9459904 12 38.9459904 35.6245192 25.9639936 46"/>
+        <polygon id="Rectangle-Copy-2" fill="#F72585" transform="translate(6.490998, 29.024839) rotate(-180.000000) translate(-6.490998, -29.024839)" points="0 12.0516856 12.9819968 12.0516856 12.9819968 35.1287432 0 45.9979929"/>
+      </g>
+    </g>
+  </g>
+</svg>

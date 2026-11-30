@@ -1,0 +1,2 @@
+/* Motion is intentionally restrained during static hero comparison. */
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}

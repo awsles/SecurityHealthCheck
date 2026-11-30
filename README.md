@@ -1,8 +1,10 @@
 # SecurityHealthCheck.org — Website design and production specification
 
-**Version:** 0.1 · design handoff / proposed baseline  
-**Status:** Ready for art-direction review and prototype implementation; not a deployed website.  
+**Version:** 0.2.1 · Metropolitan consolidation
+**Status:** Working visual prototype; hero composition awaiting selection.
 **Purpose:** This README is a self-contained brief for a designer, developer, or a new ChatGPT conversation. It defines the service, creative direction, content, technical requirements, production sequence and acceptance criteria. Treat explicit requirements as binding and proposed defaults as changeable pending approval.
+
+> **v0.2.1 controlling release note:** Metropolitan, Refined Serif (the approved system stack from v0.2.0), original Lines1.svg and the supplied unmodified brandmark are approved. The active website has no theme switcher. Use `website/index.html` (A, split hero) or `website/hero-b.html` (B, immersive hero), or the corresponding standalone previews. The dedicated `website/css/Metropolitan.css` controls the theme. No corporate name, pricing, actual contact details, privacy/terms or final regulatory wording appear in the active site. Hosting and domain ownership are outside scope. Sections below preserve original design context; where inconsistent, this release note and DECISIONS.md, ROADMAP.md and design/DesignSystem.md take precedence. Final complementary artwork and full site structure are not yet complete.
 
 ## 1. Executive brief
 
@@ -16,14 +18,14 @@ The experience should blend the mathematical elegance of generative art with war
 
 | Item | Status | Direction |
 |---|---|---|
-| Domain | Intended, unverified | `SecurityHealthCheck.org` (corrected spelling from early brief); verify registration, ownership and DNS before launch. |
+| Domain | Intended, unverified | `SecurityHealthCheck.org` (intended address); ownership and hosting are outside scope. |
 | Audience | Required | Non-technical owners, directors, operations/finance leaders at smaller businesses. Design-conscious high-end art galleries are an important segment, not the sole target. |
 | Service | Required | Base Security Health Check; advanced readiness and testing mentioned discreetly, not a competing product catalogue. |
 | Runtime | Required | Client-side only: static HTML/CSS/JS/assets; no application server, database, serverless functions, live scans, or account login. Static HTTPS hosting is expected. |
 | Visual preferences | Required | User likes `Lines1.svg` for lead-in artwork and the warmth/feel of the supplied gallery reference. Mix generative art with depth and texture, photography and technical illustration. |
-| Theme | Proposed baseline | **Contemporary Intelligence — Metropolitan × Mineral**; retain alternate palettes for prototype comparison. Not yet explicitly selected by the user. |
+| Theme | Approved | **Metropolitan**; Refined Serif; original Lines1.svg. Other themes are archived. |
 | Headline | Proposed | “Clarity in a connected world.” The hero subheading must identify the service as a cybersecurity assessment for smaller businesses. |
-| Branding | Pending | Standalone wordmark, optionally endorsed “A service from Synergy”; confirm legal operator, trademark/wordmark, and endorsement. Do not imply nonprofit status from `.org`. |
+| Branding | Approved visual mark | Supplied SVG symbol with Security Health Check wordmark. Corporate endorsement deferred until v0.9. Do not imply nonprofit status from `.org`. |
 | Pricing | Proposed | No published pricing initially; scope/quote through consultation. Do not invent prices, turnaround times or guarantees. |
 | Contact | Pending | Verified business email and local enquiry builder; no backend or external form service unless separately approved. |
 | Locale | Proposed | International English, consistent spelling and jurisdiction-aware privacy copy. No localization at launch. |
@@ -95,19 +97,19 @@ GDPR/UK GDPR where applicable, CCPA as amended by CPRA where applicable, custome
 
 | Asset | Role | Usage |
 |---|---|---|
-| [`references/Lines1.svg`](references/Lines1.svg) | User-supplied preferred lead-in | Original 340×200 viewBox, 65 paths; warm muted lines with a copper accent band. Transparent background. Preserve unmodified. Preview on charcoal. |
-| [`references/gallery-mood-reference.png`](references/gallery-mood-reference.png) | User-supplied reference for warmth, lighting and editorial atmosphere | Converted from the supplied WebP-encoded file (named `.png`) to actual PNG; same 680×408 pixels, no retouching. Reference only, never publish as site content without rights. |
-| [`candidates/lines-metropolitan.svg`](candidates/lines-metropolitan.svg) | Editable recoloring of Lines1 | Bronze/stone line palette; transparent, use on dark background. Candidate only. |
-| [`candidates/lines-mineral.svg`](candidates/lines-mineral.svg) | Editable recoloring of Lines1 | Titanium/limestone/copper palette; transparent, use on dark background. Candidate only. |
-| [`candidates/folded-ribbon-study.svg`](candidates/folded-ribbon-study.svg) | Original vector composition study | Broad layered ribbons, contrasting with fine lines; prototype depth/materiality, not photorealistic final art. Named SVG paths for animation. |
+| [`references/Lines1.svg`](design/references/Lines1.svg) | User-supplied preferred lead-in | Original 340×200 viewBox, 65 paths; warm muted lines with a copper accent band. Transparent background. Preserve unmodified. Preview on charcoal. |
+| [`references/gallery-mood-reference.png`](design/references/gallery-mood-reference.png) | User-supplied reference for warmth, lighting and editorial atmosphere | Converted from the supplied WebP-encoded file (named `.png`) to actual PNG; same 680×408 pixels, no retouching. Reference only, never publish as site content without rights. |
+| [`candidates/lines-metropolitan.svg`](design/candidates/lines-metropolitan.svg) | Editable recoloring of Lines1 | Bronze/stone line palette; transparent, use on dark background. Candidate only. |
+| [`candidates/lines-mineral.svg`](design/candidates/lines-mineral.svg) | Editable recoloring of Lines1 | Titanium/limestone/copper palette; transparent, use on dark background. Candidate only. |
+| [`candidates/folded-ribbon-study.svg`](design/candidates/folded-ribbon-study.svg) | Original vector composition study | Broad layered ribbons, contrasting with fine lines; prototype depth/materiality, not photorealistic final art. Named SVG paths for animation. |
 
 Preview the SVGs against their intended backgrounds in a browser; transparent SVGs may appear faint on white in Markdown viewers. SVG candidates contain geometry and gradients, not external dependencies or executable scripts.
 
-![Warmth and lighting reference (not for publication)](references/gallery-mood-reference.png)
+![Warmth and lighting reference (not for publication)](design/references/gallery-mood-reference.png)
 
-![Original lead-in line study (transparent; view on charcoal)](references/Lines1.svg)
+![Original lead-in line study (transparent; view on charcoal)](design/references/Lines1.svg)
 
-![Folded ribbon composition study](candidates/folded-ribbon-study.svg)
+![Folded ribbon composition study](design/candidates/folded-ribbon-study.svg)
 
 ### Palette alternatives
 
@@ -551,7 +553,7 @@ Suggested QA tools (not mandatory runtime dependencies): W3C HTML validator, axe
 | Confirm intended domain and ownership | Before public staging/deployment | Use corrected spelling `SecurityHealthCheck.org` provisionally. No domain check performed. |
 | Final creative direction | Phase 1 | Compare Metropolitan × Mineral with original Lines1 and alternate dimensional lead-in; choose based on mockups, not labels. |
 | Logo, font choices and accent palette | Phase 1 | Wordmark and Newsreader/Inter starting point. Test final contrast and license. |
-| Operator/endorsement, region and approved expertise | Before final copy | Confirm legal identity, relationship to Synergy and actual credentials. Do not invent. |
+| Operator/endorsement, region and approved expertise | Before final copy | Confirm legal identity, relationship to service provider and actual credentials. Do not invent. |
 | Contact address and enquiry route | Before launch | Use verified email, client-side composer optional; third-party booking only if approved. |
 | Commercial limits, engagement scope, turnaround and pricing | Before final copy/SOW | Keep website scope-based; confirm actual offer with service owner. |
 | Legal privacy/terms and regulatory copy | Before launch | Review against actual jurisdiction, operator and processing. No certification claim. |
@@ -596,4 +598,4 @@ After approval, use this follow-up prompt:
 
 ### Maintenance of this specification
 
-Treat this README as the design source of truth until superseded by explicit user decisions. Record changes in `CHANGELOG.md` and update relevant requirements, design tokens, sitemap, assets and tests together. Version each release and preserve original artwork references. Do not silently substitute a different framework, theme, logo, service scope or data collection method. Keep internal assessment methods and automation architecture out of public copy. The scope of this pack is a design and implementation specification plus candidate artwork, **not** a functioning website or a production release.
+Treat this README as the design source of truth until superseded by explicit user decisions. Record changes in `CHANGELOG.md` and update relevant requirements, design tokens, sitemap, assets and tests together. Version each release and preserve original artwork references. Do not silently substitute a different framework, theme, logo, service scope or data collection method. Keep internal assessment methods and automation architecture out of public copy. The scope of this pack is a design and implementation specification plus candidate artwork, a working visual prototype, **not** a production release.

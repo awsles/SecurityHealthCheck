@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+ <title id="title">Folded ribbon study</title><desc id="desc">Intersecting sculptural ribbons in stone, copper and graphite; a conceptual study for a connected business.</desc>
+ <defs>
+  <linearGradient id="stone" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#f5f0e7"/><stop offset=".44" stop-color="#bdb3a4"/><stop offset="1" stop-color="#706860"/></linearGradient>
+  <linearGradient id="bronze" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#62412e"/><stop offset=".5" stop-color="#c29a65"/><stop offset=".74" stop-color="#e2c3a0"/><stop offset="1" stop-color="#806047"/></linearGradient>
+  <linearGradient id="graphite" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9b9b96"/><stop offset=".5" stop-color="#4b4b48"/><stop offset="1" stop-color="#242321"/></linearGradient>
+  <radialGradient id="back"><stop stop-color="#46413a"/><stop offset="1" stop-color="#242321"/></radialGradient>
+ </defs>
+ <rect width="960" height="540" fill="url(#back)"/>
+ <g id="sculpture" transform="translate(38 8)">
+  <path id="back-fold" d="M80 338 C225 83 382 48 524 164 C650 268 757 267 856 111 L868 195 C765 351 638 343 499 246 C365 154 224 164 128 400 Z" fill="url(#graphite)" stroke="#9b9b96" stroke-opacity=".3"/>
+  <path id="stone-fold" d="M100 323 C218 155 318 82 442 193 C533 276 613 409 747 337 C795 311 833 257 860 196 L847 293 C805 384 739 448 644 431 C524 410 453 261 352 236 C257 213 204 276 149 379 Z" fill="url(#stone)"/>
+  <path id="copper-fold" d="M64 411 C195 365 280 293 359 201 C443 103 548 62 646 132 C742 200 777 307 856 357 L842 400 C751 353 708 249 623 200 C538 151 473 178 393 263 C298 365 198 431 91 458 Z" fill="url(#bronze)"/>
+  <g fill="none" stroke="#e5d4bd" stroke-opacity=".23" stroke-width="1">
+   <path d="M93 427 C195 388 292 326 377 233 C464 139 551 101 637 167 C720 230 769 331 850 379"/>
+   <path d="M116 343 C228 177 322 109 430 212 C528 307 605 428 748 364 C799 341 835 290 852 236"/>
+  </g>
+ </g>
+</svg>
