@@ -4,3 +4,35 @@
 .dark-surface{background:var(--dark);color:var(--paper)}
 .light-surface{background:var(--paper);color:var(--ink)}
 .art-frame{background:radial-gradient(ellipse at 45% 50%,var(--art-glow) 0%,var(--hero-bg) 76%)}
+
+/* v0.2.2 visual system: palette unchanged; semantic component treatments. */
+:root {
+  --heading-tracking: -.045em;
+  --heading-leading: 1.08;
+  --heading-1: clamp(54px, 5.4vw, 82px);
+  --heading-2: clamp(37px, 4.1vw, 60px);
+  --heading-3: clamp(23px, 1.8vw, 28px);
+  --section-space: clamp(72px, 8vw, 120px);
+  --card-gap: clamp(22px, 2.5vw, 36px);
+  --card-padding: clamp(18px, 2.1vw, 28px);
+  --panel-background: #faf6ef;
+  --panel-radius: 4px;
+  --transition-depth: 42px;
+  --control-radius: 3px;
+  --diagram-plane: #756858;
+  --diagram-stroke: #c4ad90;
+  --diagram-edge: #5d5141;
+  --diagram-edge-stroke: #b29b7b;
+  --diagram-node: #c8b599;
+  --diagram-label: #f2e9dc;
+}
+/* A: editorial typography, open space and hairline rules. B: discrete panels. */
+[data-cards="editorial"] .services {background:transparent;border:0;gap:var(--card-gap);}
+[data-cards="editorial"] .service {background:transparent;border-top:1px solid var(--line);padding:22px 0 13px;}
+[data-cards="panels"] .services {background:transparent;border:0;gap:clamp(12px,1.4vw,20px);}
+[data-cards="panels"] .service {background:var(--panel-background);border:1px solid var(--line);border-radius:var(--panel-radius);padding:var(--card-padding);}
+/* A: crisp boundaries (default). B: a shallow gradient between sections; never behind text. */
+[data-transitions="soft"] .intro {background:linear-gradient(to bottom,var(--dark) 0,var(--paper) var(--transition-depth),var(--paper) 100%);}
+[data-transitions="soft"] .approach,[data-transitions="soft"] .closing {background:linear-gradient(to bottom,var(--paper) 0,var(--dark) var(--transition-depth),var(--dark) 100%);}
+[data-transitions="soft"] .results,[data-transitions="soft"] .site-footer {background:linear-gradient(to bottom,var(--dark) 0,var(--paper) var(--transition-depth),var(--paper) 100%);}
+[data-transitions="soft"] .site-footer .wrap {padding-top:calc(var(--transition-depth) + 24px);}

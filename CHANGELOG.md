@@ -1,3 +1,12 @@
+# v0.2.2 — Visual design system
+
+- Consolidated approved immersive hero; removed active split variant.
+- Refined Serif hierarchy, section rhythm, controls and responsive assessment grid.
+- Added standalone independent A/B comparison for assessment cards and section boundaries. Editorial/distinct are provisional defaults; no comparison controls in active site.
+- Preserved original artwork, mark, content and existing interactions.
+
+---
+
 # v0.2.1 — Metropolitan consolidation
 
 - Applied approved Metropolitan palette and Refined Serif system stack.

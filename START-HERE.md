@@ -1,7 +1,7 @@
-# Start here — v0.2.1
+# Start here — v0.2.2
 
-Compare `SecurityHealthCheck-Preview-A.html` (split composition) and `SecurityHealthCheck-Preview-B.html` (immersive artwork behind text). These are complete self-contained HTML documents. Alternatively open `website/index.html` or `website/hero-b.html`; both use the same CSS, JS and local assets. No server-side application execution or network access is required. The optional PowerShell preview launcher serves static files only. No A/B tracking or visitor data is collected.
+Open `SecurityHealthCheck-Comparison.html` to compare assessment cards (A editorial/B bordered) and section transitions (A distinct/B graduated). Toggle independently and use the jump links. No network, visitor tracking or persistence. Hide the controls for uninterrupted viewing.
 
-Both use the approved Metropolitan palette, Refined Serif stack, original Lines1.svg and supplied logo. No Design Studio controls or corporate name are present. All other content is identical; only hero layout varies. A is the default pending review. Desktop/mobile screenshots are in `design/previews/`. Older theme studies are archived privately.
+`SecurityHealthCheck-Preview.html` is the clean standalone preview. `website/index.html` is the equivalent multi-file source. Both use the approved immersive hero, Metropolitan palette, Refined Serif stack, supplied mark and original Lines1.svg. A/A is provisional. No server-side execution; optional local static preview launcher remains available.
 
-Next: choose A or B (or request a specific adjustment), then v0.2.2 refines the visual design system. No further logo exploration. Commercial, legal and actual contact details remain deferred. Testing limitations are documented in `tests/TestResults.md`.
+Next: choose card and transition treatments, then develop complementary artwork in v0.2.3. Commercial and legal details remain deferred. See tests/TestResults.md for actual validation.

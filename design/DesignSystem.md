@@ -1,4 +1,4 @@
-# Design system — v0.2.1
+# Design system — v0.2.2
 
 Approved Metropolitan theme, see `../website/css/Metropolitan.css`. The remaining stylesheets govern structure, components, motion and responsive behavior.
 
@@ -12,4 +12,13 @@ Approved Metropolitan theme, see `../website/css/Metropolitan.css`. The remainin
 | Cordovan | #79443C |
 | Light text accent | #775338 |
 
-Heading font: Baskerville, Palatino Linotype, Book Antiqua, Palatino, Times New Roman, serif (the original Refined Serif option). Arial/Helvetica body. Actual installed font varies. Supplied mark retains original colors. 1320px max content width, adaptive padding, 4/2/1-column assessment grid. Light and dark surface tokens. Use visible text with risk colors. Keyboard focus, readable text over imagery, reduced-motion support. A split hero vs B immersive hero with dark gradient; stacked at mobile sizes. Component and type refinements are the next milestone.
+Heading font: Baskerville, Palatino Linotype, Book Antiqua, Palatino, Times New Roman, serif (the original Refined Serif option). Arial/Helvetica body. Actual installed font varies. Supplied mark retains original colors. 1320px max content width, adaptive padding, 4/2/1-column assessment grid. Light and dark surface tokens. Use visible text with risk colors. Keyboard focus, readable text over imagery, reduced-motion support. Approved immersive hero with dark gradient; artwork below copy on mobile. No split variant in active site.
+
+## Type and component tokens
+
+- H1: 54–82px desktop; 44–56px narrow mobile (responsive overrides); H2: 37–60px; H3 service headings: 23–28px, Refined Serif. Body: Arial/Helvetica 16px/1.65; service body 15px/1.6; navigation and buttons 14px; service disclosure 13px.
+- Heading line-height 1.08; tracking −0.045em (service headings −0.035em). Section spacing 72–120px; introductory and assessment sections have smaller adjacent padding. Max width 1320px. Assessment grid 4/2/1 columns (single at ≤560px).
+- Buttons ≥48px height, 3px radius; diagram/disclosure controls ≥44px; visible keyboard focus.
+- A editorial cards: transparent, top rule and open gaps. B panels: light fill #FAF6EF, fine border and 4px corners. A is provisional default.
+- A distinct transitions: abrupt surface boundary. B graduated: 42px blend from previous background into next, with text outside transition. A is provisional default.
+- Theme tokens and treatments in Metropolitan.css; structural layout, component styles and breakpoints in their own CSS. Risk text accompanies color. System font stack retained; no font files redistributed. Comparison uses local controls only; no data collection. Production art and motion remain deferred.

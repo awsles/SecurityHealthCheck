@@ -1,8 +1,8 @@
 <!doctype html>
-<html lang="en" data-hero="split">
+<html lang="en" data-hero="immersive" data-cards="editorial" data-transitions="distinct">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Security Health Check — Metropolitan preview v0.2.1</title><meta name="robots" content="noindex,nofollow">
+<title>Security Health Check — Metropolitan preview v0.2.2</title><meta name="robots" content="noindex,nofollow">
 <style>
 /* Approved Metropolitan visual tokens; Refined Serif system stack. */
 :root{color-scheme:light;--dark:#242321;--dark2:#302d29;--paper:#f5f0e7;--paper2:#eae3d7;--ink:#282623;--muted:#625c53;--gold:#c29a65;--accent:#775338;--line:#d7cdbd;--hero-bg:#242321;--hero-text:#f5f0e7;--hero-muted:#c9c1b3;--hero-line:#4c473f;--hero-accent:#d1ae7f;--title:"Baskerville","Palatino Linotype","Book Antiqua",Palatino,"Times New Roman",serif;--body:Arial,Helvetica,sans-serif;--walnut:#806047;--warm-grey:#aaa69b;--cordovan:#79443c;--focus:#b97438;--button-ink:#211e1a;--dark-muted:#d3cbc0;--art-glow:#37332d;--diagram-divider:#706659;--report-paper:#fffefa;--report-ink:#252321;--report-line:#d9d3c9;--risk-high:#963f38;--risk-good:#386c52;--risk-review:#62666a;--risk-medium:#845914}
@@ -10,6 +10,39 @@
 .dark-surface{background:var(--dark);color:var(--paper)}
 .light-surface{background:var(--paper);color:var(--ink)}
 .art-frame{background:radial-gradient(ellipse at 45% 50%,var(--art-glow) 0%,var(--hero-bg) 76%)}
+
+/* v0.2.2 visual system: palette unchanged; semantic component treatments. */
+:root {
+  --heading-tracking: -.045em;
+  --heading-leading: 1.08;
+  --heading-1: clamp(54px, 5.4vw, 82px);
+  --heading-2: clamp(37px, 4.1vw, 60px);
+  --heading-3: clamp(23px, 1.8vw, 28px);
+  --section-space: clamp(72px, 8vw, 120px);
+  --card-gap: clamp(22px, 2.5vw, 36px);
+  --card-padding: clamp(18px, 2.1vw, 28px);
+  --panel-background: #faf6ef;
+  --panel-radius: 4px;
+  --transition-depth: 42px;
+  --control-radius: 3px;
+  --diagram-plane: #756858;
+  --diagram-stroke: #c4ad90;
+  --diagram-edge: #5d5141;
+  --diagram-edge-stroke: #b29b7b;
+  --diagram-node: #c8b599;
+  --diagram-label: #f2e9dc;
+}
+/* A: editorial typography, open space and hairline rules. B: discrete panels. */
+[data-cards="editorial"] .services {background:transparent;border:0;gap:var(--card-gap);}
+[data-cards="editorial"] .service {background:transparent;border-top:1px solid var(--line);padding:22px 0 13px;}
+[data-cards="panels"] .services {background:transparent;border:0;gap:clamp(12px,1.4vw,20px);}
+[data-cards="panels"] .service {background:var(--panel-background);border:1px solid var(--line);border-radius:var(--panel-radius);padding:var(--card-padding);}
+/* A: crisp boundaries (default). B: a shallow gradient between sections; never behind text. */
+[data-transitions="soft"] .intro {background:linear-gradient(to bottom,var(--dark) 0,var(--paper) var(--transition-depth),var(--paper) 100%);}
+[data-transitions="soft"] .approach,[data-transitions="soft"] .closing {background:linear-gradient(to bottom,var(--paper) 0,var(--dark) var(--transition-depth),var(--dark) 100%);}
+[data-transitions="soft"] .results,[data-transitions="soft"] .site-footer {background:linear-gradient(to bottom,var(--dark) 0,var(--paper) var(--transition-depth),var(--paper) 100%);}
+[data-transitions="soft"] .site-footer .wrap {padding-top:calc(var(--transition-depth) + 24px);}
+
 </style>
 <style>
 *{box-sizing:border-box}
@@ -28,6 +61,14 @@ h1{font-size:clamp(54px,5.4vw,82px);margin:0 0 25px}
 h2{font-size:clamp(38px,4.1vw,60px);margin:0 0 22px}
 :root{--max:1320px;--pad:clamp(24px,5.4vw,82px)}
 html{scroll-padding-top:20px}
+
+/* Refined Serif hierarchy; retain the approved installed-font stack. */
+h1,h2,h3{font-family:var(--title);font-weight:400;letter-spacing:var(--heading-tracking);line-height:var(--heading-leading)}
+h1{font-size:var(--heading-1)}
+h2{font-size:var(--heading-2)}
+h3{font-size:var(--heading-3)}
+body{line-height:1.65}
+
 </style>
 <style>
 .wrap{max-width:var(--max);margin:auto;padding-inline:var(--pad)}
@@ -47,16 +88,25 @@ nav{display:flex;gap:clamp(14px,3vw,36px);font-size:13px;color:var(--hero-muted)
 .closing{text-align:center}
 .closing .wrap{display:flex;align-items:center;flex-direction:column}
 .site-footer .wrap{display:flex;justify-content:space-between;padding-block:24px;color:var(--muted);font-size:12px}
-/* Shared structure; only the hero composition differs between previews. */
+/* Approved immersive hero composition. */
 .hero-grid{position:relative;min-height:600px;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
 .hero-copy{position:relative;z-index:2;min-width:0}
 .hero-art{min-width:0}
-html[data-hero="immersive"] .hero-grid{display:grid;grid-template-columns:1fr;isolation:isolate;min-height:660px;align-content:center}
-html[data-hero="immersive"] .hero-copy{max-width:620px}
-html[data-hero="immersive"] .hero-art{position:absolute;inset:0;z-index:-1;overflow:hidden}
-html[data-hero="immersive"] .hero-art::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--hero-bg) 1%,rgba(36,35,33,.96) 22%,rgba(36,35,33,.85) 38%,rgba(36,35,33,.38) 60%,transparent 86%);pointer-events:none}
-html[data-hero="immersive"] .art-frame{height:100%;aspect-ratio:auto;overflow:hidden}
-html[data-hero="immersive"] .art{width:100%;height:100%;object-fit:cover;object-position:70% center;opacity:.93;transform:none;animation:none}
+.hero-grid{display:grid;grid-template-columns:1fr;isolation:isolate;min-height:660px;align-content:center}
+.hero-copy{max-width:620px}
+.hero-art{position:absolute;inset:0;z-index:-1;overflow:hidden}
+.hero-art::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--hero-bg) 1%,rgba(36,35,33,.96) 22%,rgba(36,35,33,.85) 38%,rgba(36,35,33,.38) 60%,transparent 86%);pointer-events:none}
+.art-frame{height:100%;aspect-ratio:auto;overflow:hidden}
+.art{width:100%;height:100%;object-fit:cover;object-position:70% center;opacity:.93;transform:none;animation:none}
+
+
+/* Consistent section rhythm and a generous editorial grid. */
+.intro,.assessment,.approach,.results,.closing{padding-block:var(--section-space)}
+.intro{padding-bottom:clamp(40px,5vw,70px)}
+.assessment{padding-top:clamp(30px,4vw,52px)}
+.section-head{margin-bottom:clamp(32px,4vw,52px)}
+.header-inner{padding-block:22px}
+.site-footer .wrap{padding-block:28px}
 
 </style>
 <style>
@@ -134,27 +184,53 @@ nav a:hover,.text-link:hover{text-decoration:underline;text-underline-offset:5px
 .art{display:block;width:100%;height:100%;object-fit:contain;transform:scale(1.04)}
 .hero-copy h1{letter-spacing:-.045em;line-height:1.04}
 
+
+/* Shared component hierarchy and interaction affordances. */
+.hero-copy h1{letter-spacing:var(--heading-tracking);line-height:var(--heading-leading)}
+.wordmark{font-size:16px}
+nav{font-size:14px}
+.header-cta{font-size:14px;min-height:44px;display:inline-flex;align-items:center}
+.button{border-radius:var(--control-radius);padding:15px 22px;min-height:48px;font-size:14px;gap:18px}
+.text-link{font-size:14px;display:inline-flex;gap:7px;align-items:center;min-height:44px}
+.service{gap:11px}
+.service h3{font:400 var(--heading-3)/1.13 var(--title);letter-spacing:-.035em}
+.service p{font-size:15px;line-height:1.6}
+.service summary{font-size:13px;min-height:44px;padding-block:11px;list-style-position:inside}
+.service summary:hover{text-decoration:underline;text-underline-offset:3px}
+.card-top{margin-bottom:5px}
+.card-top svg{width:46px;height:46px}
+.diagram-controls button{min-height:44px}
+.plane{fill:var(--diagram-plane);stroke:var(--diagram-stroke)}
+.edge{fill:var(--diagram-edge);stroke:var(--diagram-edge-stroke)}
+.nodes{fill:var(--diagram-node);stroke:var(--diagram-node)}
+.diagram-layer text{fill:var(--diagram-label)}
+.footer-wordmark{font-size:13px}
+
 </style>
 <style>
 /* Motion is intentionally restrained during static hero comparison. */
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+
 </style>
 <style>
 @media(max-width:1024px){.hero-grid{min-height:500px;gap:28px}h1{font-size:clamp(48px,6vw,67px)}.services{grid-template-columns:repeat(2,1fr)}.header-inner{gap:20px}nav{gap:16px}}
 @media(max-width:720px){html{scroll-padding-top:150px}.header-inner{flex-wrap:wrap;padding-block:17px;gap:17px}.header-inner nav{width:100%;order:3;font-size:12px;gap:17px;flex-wrap:wrap}.hero-grid,.split,.approach-grid{grid-template-columns:1fr}.hero-grid{min-height:0;padding-block:46px 28px;gap:32px}.hero h1{font-size:clamp(49px,10vw,66px)}.desktop-break{display:none}.hero-art .art-frame{aspect-ratio:1.55}.hero-foot{font-size:10px;gap:10px}.section-head{display:block}.section-head>p{margin-top:16px}.service{padding:17px;gap:10px}.service h3{font-size:15px}.service p{font-size:13px}.report{transform:none;padding:20px}.report-head{font-size:9px}.layer-description{min-height:0}.closing h2{font-size:56px}}
 @media(max-width:360px){.services{grid-template-columns:1fr}.hero h1{font-size:44px}.actions{gap:14px}.hero-foot span{max-width:55%}}
-@media(max-width:1024px){.hero-grid{min-height:520px}html[data-hero="immersive"] .hero-grid{min-height:600px}}
-@media(max-width:720px){html{scroll-padding-top:15px}.hero-grid{grid-template-columns:1fr;min-height:0;padding-block:40px 25px}.header-inner{padding-block:17px}.header-inner nav{gap:20px}.hero-art .art-frame{aspect-ratio:1.7}html[data-hero="immersive"] .hero-grid{min-height:650px;align-content:start;padding-bottom:230px}html[data-hero="immersive"] .hero-art{inset:0}html[data-hero="immersive"] .art{object-position:60% bottom;object-fit:contain;align-self:end;height:55%}html[data-hero="immersive"] .art-frame{display:grid;align-items:end;aspect-ratio:auto}html[data-hero="immersive"] .hero-art::after{background:linear-gradient(180deg,var(--hero-bg) 0%,var(--hero-bg) 44%,rgba(36,35,33,.93) 56%,rgba(36,35,33,.2) 77%,transparent 95%)}.footer-wordmark{white-space:normal}}
-@media(max-width:360px){.hero h1{font-size:44px}html[data-hero="immersive"] .hero-grid{padding-bottom:185px}.site-footer .wrap{font-size:11px}}
+@media(max-width:1024px){.hero-grid{min-height:520px}.hero-grid{min-height:600px}}
+@media(max-width:720px){html{scroll-padding-top:15px}.hero-grid{grid-template-columns:1fr;min-height:0;padding-block:40px 25px}.header-inner{padding-block:17px}.header-inner nav{gap:20px}.hero-art .art-frame{aspect-ratio:1.7}.hero-grid{min-height:650px;align-content:start;padding-bottom:230px}.hero-art{inset:0}.art{object-position:60% bottom;object-fit:contain;align-self:end;height:55%}.art-frame{display:grid;align-items:end;aspect-ratio:auto}.hero-art::after{background:linear-gradient(180deg,var(--hero-bg) 0%,var(--hero-bg) 44%,rgba(36,35,33,.93) 56%,rgba(36,35,33,.2) 77%,transparent 95%)}.footer-wordmark{white-space:normal}}
+@media(max-width:360px){.hero h1{font-size:44px}.hero-grid{padding-bottom:185px}.site-footer .wrap{font-size:11px}}
+
+
+@media(max-width:720px){.header-inner nav{gap:18px}.header-inner nav a{padding-block:7px}.service h3{font-size:24px}.service p{font-size:15px}.service summary{font-size:13px}.hero h1{line-height:1.08}}
+@media(max-width:560px){.services{grid-template-columns:1fr}.card-top svg{width:42px;height:42px}.service h3{font-size:26px}.hero h1{font-size:clamp(44px,10vw,56px)}.closing h2{font-size:clamp(46px,11vw,56px)}}
+
+/* Retain the full mobile artwork width; avoid intrinsic aspect-ratio overflow. */
+.hero-art .art-frame{width:100%;height:100%;aspect-ratio:auto}
+.hero-art .art{transform:none}
+@media(max-width:560px){.actions{gap:14px}.actions .button{font-size:13px;padding-inline:15px;gap:12px}.actions .text-link{font-size:13px}}
 
 </style>
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MCIgaGVpZ2h0PSI1OCIgdmlld0JveD0iMCAwIDQwIDU4IiB2ZXJzaW9uPSIxLjEiPgogIDxnIGlkPSJQYWdlLTEiIHN0cm9rZT0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxIiBmaWxsPSJub25lIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPgogICAgPGcgaWQ9Ikdyb3VwIj4KICAgICAgPGcgaWQ9ImJyYW5kbWFyayI+CiAgICAgICAgPHJlY3QgaWQ9IlJlY3RhbmdsZSIgZmlsbD0iIzNBMENBMyIgeD0iMTIuOTgxOTk2OCIgeT0iMTIiIHdpZHRoPSIxMi45ODE5OTY4IiBoZWlnaHQ9IjM0Ii8+CiAgICAgICAgPHBvbHlnb24gaWQ9IlJlY3RhbmdsZS1Db3B5LTMiIGZpbGw9IiM3MjA5QjciIHBvaW50cz0iMjUuOTYzOTkzNiAwIDI1Ljk2Mzk5MzYgMTIgMTIuOTgxOTk2OCAxMiIvPgogICAgICAgIDxwb2x5Z29uIGlkPSJSZWN0YW5nbGUtQ29weS00IiBmaWxsPSIjM0YzN0M5IiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxOS40NzI5OTUsIDUyLjAwMDAwMCkgcm90YXRlKC0xODAuMDAwMDAwKSB0cmFuc2xhdGUoLTE5LjQ3Mjk5NSwgLTUyLjAwMDAwMCkiIHBvaW50cz0iMjUuOTYzOTkzNiA0NiAyNS45NjM5OTM2IDU4IDEyLjk4MTk5NjggNTgiLz4KICAgICAgICA8cG9seWdvbiBpZD0iUmVjdGFuZ2xlLUNvcHkiIGZpbGw9IiM0Q0M5RjAiIHBvaW50cz0iMjUuOTYzOTkzNiAxMiAzOC45NDU5OTA0IDEyIDM4Ljk0NTk5MDQgMzUuNjI0NTE5MiAyNS45NjM5OTM2IDQ2Ii8+CiAgICAgICAgPHBvbHlnb24gaWQ9IlJlY3RhbmdsZS1Db3B5LTIiIGZpbGw9IiNGNzI1ODUiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDYuNDkwOTk4LCAyOS4wMjQ4MzkpIHJvdGF0ZSgtMTgwLjAwMDAwMCkgdHJhbnNsYXRlKC02LjQ5MDk5OCwgLTI5LjAyNDgzOSkiIHBvaW50cz0iMCAxMi4wNTE2ODU2IDEyLjk4MTk5NjggMTIuMDUxNjg1NiAxMi45ODE5OTY4IDM1LjEyODc0MzIgMCA0NS45OTc5OTI5Ii8+CiAgICAgIDwvZz4KICAgIDwvZz4KICA8L2c+Cjwvc3ZnPgo="><script>document.addEventListener("DOMContentLoaded",()=>{
-'use strict';
-const descriptions=['Email domains, websites and internet services form the public-facing boundary of your business.','Employee accounts, permissions and cloud services determine who can access your systems and information.','Devices, confidential information, backups and business processes underpin day-to-day operations.'];
-const layerButtons=[...document.querySelectorAll('[data-layer]')];layerButtons.forEach(b=>b.addEventListener('click',()=>{const index=Number(b.dataset.layer);layerButtons.forEach(el=>el.setAttribute('aria-pressed',String(el===b)));document.querySelectorAll('[data-diagram]').forEach(el=>el.classList.toggle('active',Number(el.dataset.diagram)===index));document.querySelector('#layer-description').textContent=descriptions[index];}));
-const consultation=document.querySelector('#consultation');consultation.addEventListener('click',()=>{document.querySelector('#contact-message').hidden=false;consultation.setAttribute('aria-expanded','true');});consultation.setAttribute('aria-controls','contact-message');consultation.setAttribute('aria-expanded','false');
-
-});</script>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MCIgaGVpZ2h0PSI1OCIgdmlld0JveD0iMCAwIDQwIDU4IiB2ZXJzaW9uPSIxLjEiPgogIDxnIGlkPSJQYWdlLTEiIHN0cm9rZT0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxIiBmaWxsPSJub25lIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPgogICAgPGcgaWQ9Ikdyb3VwIj4KICAgICAgPGcgaWQ9ImJyYW5kbWFyayI+CiAgICAgICAgPHJlY3QgaWQ9IlJlY3RhbmdsZSIgZmlsbD0iIzNBMENBMyIgeD0iMTIuOTgxOTk2OCIgeT0iMTIiIHdpZHRoPSIxMi45ODE5OTY4IiBoZWlnaHQ9IjM0Ii8+CiAgICAgICAgPHBvbHlnb24gaWQ9IlJlY3RhbmdsZS1Db3B5LTMiIGZpbGw9IiM3MjA5QjciIHBvaW50cz0iMjUuOTYzOTkzNiAwIDI1Ljk2Mzk5MzYgMTIgMTIuOTgxOTk2OCAxMiIvPgogICAgICAgIDxwb2x5Z29uIGlkPSJSZWN0YW5nbGUtQ29weS00IiBmaWxsPSIjM0YzN0M5IiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxOS40NzI5OTUsIDUyLjAwMDAwMCkgcm90YXRlKC0xODAuMDAwMDAwKSB0cmFuc2xhdGUoLTE5LjQ3Mjk5NSwgLTUyLjAwMDAwMCkiIHBvaW50cz0iMjUuOTYzOTkzNiA0NiAyNS45NjM5OTM2IDU4IDEyLjk4MTk5NjggNTgiLz4KICAgICAgICA8cG9seWdvbiBpZD0iUmVjdGFuZ2xlLUNvcHkiIGZpbGw9IiM0Q0M5RjAiIHBvaW50cz0iMjUuOTYzOTkzNiAxMiAzOC45NDU5OTA0IDEyIDM4Ljk0NTk5MDQgMzUuNjI0NTE5MiAyNS45NjM5OTM2IDQ2Ii8+CiAgICAgICAgPHBvbHlnb24gaWQ9IlJlY3RhbmdsZS1Db3B5LTIiIGZpbGw9IiNGNzI1ODUiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDYuNDkwOTk4LCAyOS4wMjQ4MzkpIHJvdGF0ZSgtMTgwLjAwMDAwMCkgdHJhbnNsYXRlKC02LjQ5MDk5OCwgLTI5LjAyNDgzOSkiIHBvaW50cz0iMCAxMi4wNTE2ODU2IDEyLjk4MTk5NjggMTIuMDUxNjg1NiAxMi45ODE5OTY4IDM1LjEyODc0MzIgMCA0NS45OTc5OTI5Ii8+CiAgICAgIDwvZz4KICAgIDwvZz4KICA8L2c+Cjwvc3ZnPgo=">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -186,4 +262,10 @@ const consultation=document.querySelector('#consultation');consultation.addEvent
 </main>
 <footer class="site-footer light-surface"><div class="wrap"><a class="wordmark footer-wordmark" href="#top"><img class="brandmark" src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MCIgaGVpZ2h0PSI1OCIgdmlld0JveD0iMCAwIDQwIDU4IiB2ZXJzaW9uPSIxLjEiPgogIDxnIGlkPSJQYWdlLTEiIHN0cm9rZT0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxIiBmaWxsPSJub25lIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPgogICAgPGcgaWQ9Ikdyb3VwIj4KICAgICAgPGcgaWQ9ImJyYW5kbWFyayI+CiAgICAgICAgPHJlY3QgaWQ9IlJlY3RhbmdsZSIgZmlsbD0iIzNBMENBMyIgeD0iMTIuOTgxOTk2OCIgeT0iMTIiIHdpZHRoPSIxMi45ODE5OTY4IiBoZWlnaHQ9IjM0Ii8+CiAgICAgICAgPHBvbHlnb24gaWQ9IlJlY3RhbmdsZS1Db3B5LTMiIGZpbGw9IiM3MjA5QjciIHBvaW50cz0iMjUuOTYzOTkzNiAwIDI1Ljk2Mzk5MzYgMTIgMTIuOTgxOTk2OCAxMiIvPgogICAgICAgIDxwb2x5Z29uIGlkPSJSZWN0YW5nbGUtQ29weS00IiBmaWxsPSIjM0YzN0M5IiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxOS40NzI5OTUsIDUyLjAwMDAwMCkgcm90YXRlKC0xODAuMDAwMDAwKSB0cmFuc2xhdGUoLTE5LjQ3Mjk5NSwgLTUyLjAwMDAwMCkiIHBvaW50cz0iMjUuOTYzOTkzNiA0NiAyNS45NjM5OTM2IDU4IDEyLjk4MTk5NjggNTgiLz4KICAgICAgICA8cG9seWdvbiBpZD0iUmVjdGFuZ2xlLUNvcHkiIGZpbGw9IiM0Q0M5RjAiIHBvaW50cz0iMjUuOTYzOTkzNiAxMiAzOC45NDU5OTA0IDEyIDM4Ljk0NTk5MDQgMzUuNjI0NTE5MiAyNS45NjM5OTM2IDQ2Ii8+CiAgICAgICAgPHBvbHlnb24gaWQ9IlJlY3RhbmdsZS1Db3B5LTIiIGZpbGw9IiNGNzI1ODUiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDYuNDkwOTk4LCAyOS4wMjQ4MzkpIHJvdGF0ZSgtMTgwLjAwMDAwMCkgdHJhbnNsYXRlKC02LjQ5MDk5OCwgLTI5LjAyNDgzOSkiIHBvaW50cz0iMCAxMi4wNTE2ODU2IDEyLjk4MTk5NjggMTIuMDUxNjg1NiAxMi45ODE5OTY4IDM1LjEyODc0MzIgMCA0NS45OTc5OTI5Ii8+CiAgICAgIDwvZz4KICAgIDwvZz4KICA8L2c+Cjwvc3ZnPgo=" alt="" width="40" height="58"><span>Security Health Check.</span></a><a href="#top">Back to top ↑</a></div></footer></div>
 <noscript><p class="noscript">All assessment areas remain readable. Interactive diagram controls require JavaScript.</p></noscript>
-</body></html>
+<script>
+'use strict';
+const descriptions=['Email domains, websites and internet services form the public-facing boundary of your business.','Employee accounts, permissions and cloud services determine who can access your systems and information.','Devices, confidential information, backups and business processes underpin day-to-day operations.'];
+const layerButtons=[...document.querySelectorAll('[data-layer]')];layerButtons.forEach(b=>b.addEventListener('click',()=>{const index=Number(b.dataset.layer);layerButtons.forEach(el=>el.setAttribute('aria-pressed',String(el===b)));document.querySelectorAll('[data-diagram]').forEach(el=>el.classList.toggle('active',Number(el.dataset.diagram)===index));document.querySelector('#layer-description').textContent=descriptions[index];}));
+const consultation=document.querySelector('#consultation');consultation.addEventListener('click',()=>{document.querySelector('#contact-message').hidden=false;consultation.setAttribute('aria-expanded','true');});consultation.setAttribute('aria-controls','contact-message');consultation.setAttribute('aria-expanded','false');
+
+</script></body></html>

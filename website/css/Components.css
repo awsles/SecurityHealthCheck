@@ -72,3 +72,24 @@ nav a:hover,.text-link:hover{text-decoration:underline;text-underline-offset:5px
 .art{display:block;width:100%;height:100%;object-fit:contain;transform:scale(1.04)}
 .hero-copy h1{letter-spacing:-.045em;line-height:1.04}
 
+
+/* Shared component hierarchy and interaction affordances. */
+.hero-copy h1{letter-spacing:var(--heading-tracking);line-height:var(--heading-leading)}
+.wordmark{font-size:16px}
+nav{font-size:14px}
+.header-cta{font-size:14px;min-height:44px;display:inline-flex;align-items:center}
+.button{border-radius:var(--control-radius);padding:15px 22px;min-height:48px;font-size:14px;gap:18px}
+.text-link{font-size:14px;display:inline-flex;gap:7px;align-items:center;min-height:44px}
+.service{gap:11px}
+.service h3{font:400 var(--heading-3)/1.13 var(--title);letter-spacing:-.035em}
+.service p{font-size:15px;line-height:1.6}
+.service summary{font-size:13px;min-height:44px;padding-block:11px;list-style-position:inside}
+.service summary:hover{text-decoration:underline;text-underline-offset:3px}
+.card-top{margin-bottom:5px}
+.card-top svg{width:46px;height:46px}
+.diagram-controls button{min-height:44px}
+.plane{fill:var(--diagram-plane);stroke:var(--diagram-stroke)}
+.edge{fill:var(--diagram-edge);stroke:var(--diagram-edge-stroke)}
+.nodes{fill:var(--diagram-node);stroke:var(--diagram-node)}
+.diagram-layer text{fill:var(--diagram-label)}
+.footer-wordmark{font-size:13px}

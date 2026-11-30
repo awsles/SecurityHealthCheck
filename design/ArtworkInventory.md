@@ -1,4 +1,4 @@
-# Artwork inventory — v0.2.1
+# Artwork inventory — v0.2.2
 
 | File | Use | Status |
 |---|---|---|

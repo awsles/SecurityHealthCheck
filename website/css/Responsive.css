@@ -1,7 +1,15 @@
 @media(max-width:1024px){.hero-grid{min-height:500px;gap:28px}h1{font-size:clamp(48px,6vw,67px)}.services{grid-template-columns:repeat(2,1fr)}.header-inner{gap:20px}nav{gap:16px}}
 @media(max-width:720px){html{scroll-padding-top:150px}.header-inner{flex-wrap:wrap;padding-block:17px;gap:17px}.header-inner nav{width:100%;order:3;font-size:12px;gap:17px;flex-wrap:wrap}.hero-grid,.split,.approach-grid{grid-template-columns:1fr}.hero-grid{min-height:0;padding-block:46px 28px;gap:32px}.hero h1{font-size:clamp(49px,10vw,66px)}.desktop-break{display:none}.hero-art .art-frame{aspect-ratio:1.55}.hero-foot{font-size:10px;gap:10px}.section-head{display:block}.section-head>p{margin-top:16px}.service{padding:17px;gap:10px}.service h3{font-size:15px}.service p{font-size:13px}.report{transform:none;padding:20px}.report-head{font-size:9px}.layer-description{min-height:0}.closing h2{font-size:56px}}
 @media(max-width:360px){.services{grid-template-columns:1fr}.hero h1{font-size:44px}.actions{gap:14px}.hero-foot span{max-width:55%}}
-@media(max-width:1024px){.hero-grid{min-height:520px}html[data-hero="immersive"] .hero-grid{min-height:600px}}
-@media(max-width:720px){html{scroll-padding-top:15px}.hero-grid{grid-template-columns:1fr;min-height:0;padding-block:40px 25px}.header-inner{padding-block:17px}.header-inner nav{gap:20px}.hero-art .art-frame{aspect-ratio:1.7}html[data-hero="immersive"] .hero-grid{min-height:650px;align-content:start;padding-bottom:230px}html[data-hero="immersive"] .hero-art{inset:0}html[data-hero="immersive"] .art{object-position:60% bottom;object-fit:contain;align-self:end;height:55%}html[data-hero="immersive"] .art-frame{display:grid;align-items:end;aspect-ratio:auto}html[data-hero="immersive"] .hero-art::after{background:linear-gradient(180deg,var(--hero-bg) 0%,var(--hero-bg) 44%,rgba(36,35,33,.93) 56%,rgba(36,35,33,.2) 77%,transparent 95%)}.footer-wordmark{white-space:normal}}
-@media(max-width:360px){.hero h1{font-size:44px}html[data-hero="immersive"] .hero-grid{padding-bottom:185px}.site-footer .wrap{font-size:11px}}
+@media(max-width:1024px){.hero-grid{min-height:520px}.hero-grid{min-height:600px}}
+@media(max-width:720px){html{scroll-padding-top:15px}.hero-grid{grid-template-columns:1fr;min-height:0;padding-block:40px 25px}.header-inner{padding-block:17px}.header-inner nav{gap:20px}.hero-art .art-frame{aspect-ratio:1.7}.hero-grid{min-height:650px;align-content:start;padding-bottom:230px}.hero-art{inset:0}.art{object-position:60% bottom;object-fit:contain;align-self:end;height:55%}.art-frame{display:grid;align-items:end;aspect-ratio:auto}.hero-art::after{background:linear-gradient(180deg,var(--hero-bg) 0%,var(--hero-bg) 44%,rgba(36,35,33,.93) 56%,rgba(36,35,33,.2) 77%,transparent 95%)}.footer-wordmark{white-space:normal}}
+@media(max-width:360px){.hero h1{font-size:44px}.hero-grid{padding-bottom:185px}.site-footer .wrap{font-size:11px}}
 
+
+@media(max-width:720px){.header-inner nav{gap:18px}.header-inner nav a{padding-block:7px}.service h3{font-size:24px}.service p{font-size:15px}.service summary{font-size:13px}.hero h1{line-height:1.08}}
+@media(max-width:560px){.services{grid-template-columns:1fr}.card-top svg{width:42px;height:42px}.service h3{font-size:26px}.hero h1{font-size:clamp(44px,10vw,56px)}.closing h2{font-size:clamp(46px,11vw,56px)}}
+
+/* Retain the full mobile artwork width; avoid intrinsic aspect-ratio overflow. */
+.hero-art .art-frame{width:100%;height:100%;aspect-ratio:auto}
+.hero-art .art{transform:none}
+@media(max-width:560px){.actions{gap:14px}.actions .button{font-size:13px;padding-inline:15px;gap:12px}.actions .text-link{font-size:13px}}

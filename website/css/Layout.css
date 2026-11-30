@@ -15,14 +15,22 @@ nav{display:flex;gap:clamp(14px,3vw,36px);font-size:13px;color:var(--hero-muted)
 .closing{text-align:center}
 .closing .wrap{display:flex;align-items:center;flex-direction:column}
 .site-footer .wrap{display:flex;justify-content:space-between;padding-block:24px;color:var(--muted);font-size:12px}
-/* Shared structure; only the hero composition differs between previews. */
+/* Approved immersive hero composition. */
 .hero-grid{position:relative;min-height:600px;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
 .hero-copy{position:relative;z-index:2;min-width:0}
 .hero-art{min-width:0}
-html[data-hero="immersive"] .hero-grid{display:grid;grid-template-columns:1fr;isolation:isolate;min-height:660px;align-content:center}
-html[data-hero="immersive"] .hero-copy{max-width:620px}
-html[data-hero="immersive"] .hero-art{position:absolute;inset:0;z-index:-1;overflow:hidden}
-html[data-hero="immersive"] .hero-art::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--hero-bg) 1%,rgba(36,35,33,.96) 22%,rgba(36,35,33,.85) 38%,rgba(36,35,33,.38) 60%,transparent 86%);pointer-events:none}
-html[data-hero="immersive"] .art-frame{height:100%;aspect-ratio:auto;overflow:hidden}
-html[data-hero="immersive"] .art{width:100%;height:100%;object-fit:cover;object-position:70% center;opacity:.93;transform:none;animation:none}
+.hero-grid{display:grid;grid-template-columns:1fr;isolation:isolate;min-height:660px;align-content:center}
+.hero-copy{max-width:620px}
+.hero-art{position:absolute;inset:0;z-index:-1;overflow:hidden}
+.hero-art::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--hero-bg) 1%,rgba(36,35,33,.96) 22%,rgba(36,35,33,.85) 38%,rgba(36,35,33,.38) 60%,transparent 86%);pointer-events:none}
+.art-frame{height:100%;aspect-ratio:auto;overflow:hidden}
+.art{width:100%;height:100%;object-fit:cover;object-position:70% center;opacity:.93;transform:none;animation:none}
 
+
+/* Consistent section rhythm and a generous editorial grid. */
+.intro,.assessment,.approach,.results,.closing{padding-block:var(--section-space)}
+.intro{padding-bottom:clamp(40px,5vw,70px)}
+.assessment{padding-top:clamp(30px,4vw,52px)}
+.section-head{margin-bottom:clamp(32px,4vw,52px)}
+.header-inner{padding-block:22px}
+.site-footer .wrap{padding-block:28px}

@@ -1,4 +1,4 @@
-# Decision record — v0.2.1
+# Decision record — v0.2.2
 
 ## Approved
 - Standalone Security Health Check identity; supplied original logo geometry and colors. No corporate name in the site; endorsement deferred to v0.9.
@@ -8,9 +8,11 @@
 - Pricing, actual contact, privacy, terms and final regulatory wording deferred to v0.9.
 - Keep releases complete and versioned; concise release summaries.
 
+- Immersive hero B approved; split hero retired from active site.
+
 ## Pending
-- Hero composition: A split (default) versus B immersive. Both are offline comparison prototypes, not live traffic experiments.
-- v0.2.2 visual design system refinement: heading sizes, spacing, components and actual font availability/licensing if later adopting a specific distributed typeface. No separate branding exploration.
+- Assessment cards: A editorial (provisional default) vs B bordered panels. Section transitions: A distinct (provisional default) vs B graduated. Independent local comparison controls; no tracking.
+- Visual system implemented; actual font availability/licensing if later adopting a specific distributed typeface. No separate branding exploration.
 - Complementary artwork, full site structure and richer animation remain future work.
 
 ## Implementation choices
