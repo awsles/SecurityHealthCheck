@@ -1,0 +1,15 @@
+# Drafts
+.[Dd]rafts/
+
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+*.swp
+~$*
+.[Tt]emp/
+
+# Ignore
+*.zip
+
