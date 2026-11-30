@@ -1,3 +1,12 @@
+# v0.9.4 — Current decisions (supersede prior proposals)
+
+- No public pricing or standard commercial engagement scope; contact details and corporate endorsement placeholders only. No endorsement claimed.
+- Defer artwork clearance; do not represent rights as cleared.
+- Combine commercial, legal and preparation milestones. Legal pages are drafts with explicit unresolved fields; no claim of legal or WCAG compliance.
+- Retain original local enquiry flow and provisional recipient; no scheduling or third-party form submission.
+- Design decision made in this release: optional per-view loading of remote historical images to avoid automatic third-party requests; no image gate persistence. Revisit if approved provider arrangements change.
+- Keep sample report placeholder and draft SEO noindex; no hosting or ownership activity.
+
 # v0.9.0.1 decisions
 
 - Historical feature uses separate HTML, exact supplied URLs and no thumbnail generation/download. Provisional links require rights and direct-image review before public release.

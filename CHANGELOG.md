@@ -1,3 +1,11 @@
+# v0.9.4 — Pre-production preparation (combined)
+
+- Added Privacy Notice, Website Terms of Use and Accessibility Statement, with footer links and standalone preview popups. Added form-level notice before enquiry fields.
+- Retained provisional contact address, added contact and corporate endorsement placeholders without asserting an endorsement. No pricing or standardized commercial scope published.
+- Added per-view external historical image opt-in with source links, no persistence and hide control. No external image request before opt-in through site code; original URLs and attribution preserved.
+- Updated draft sitemap, placeholder register, legal review and release gates. Artwork clearance deferred; original deployed image assets unchanged. Sample report content unchanged (shared footer links added).
+- Chromium embedded checks passed at four widths; direct file and routed navigation blocked. No actual external image retrieval, mailbox delivery or live hosting tests.
+
 # v0.9.0.1 — The Art of Looking Closer
 
 - Add a history feature link below the specified Business Challenge narrative, opening a modal with a separate HTML page.

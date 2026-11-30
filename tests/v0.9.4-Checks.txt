@@ -1,0 +1,29 @@
+Static: all 12 HTML pages noindex; local links and asset references resolve; legal footer links; all 15 history images gated; captions non-clickable.
+All existing deployed artwork byte-identical to v0.9.0.2.
+Embedded standalone preview: three legal page popups opened and closed successfully.
+320px virtual-origin: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at https://securityhealthcheck.test/index.html
+Call log:
+  - navigating to "https://securityhealthcheck.test/index.html", waiting until "load"
+
+390px virtual-origin: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at https://securityhealthcheck.test/index.html
+Call log:
+  - navigating to "https://securityhealthcheck.test/index.html", waiting until "load"
+
+768px virtual-origin: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at https://securityhealthcheck.test/index.html
+Call log:
+  - navigating to "https://securityhealthcheck.test/index.html", waiting until "load"
+
+1440px virtual-origin: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at https://securityhealthcheck.test/index.html
+Call log:
+  - navigating to "https://securityhealthcheck.test/index.html", waiting until "load"
+
+
+Embedded regression tests:
+320px: Embedded main preview, three legal popups, responsive widths, enquiry notice and draft passed.
+320px: Embedded history page, default no image src or network requests, opt-in assigns 15 URLs, hide removes src; responsive layout passed. Remote delivery not tested.
+390px: Embedded main preview, three legal popups, responsive widths, enquiry notice and draft passed.
+390px: Embedded history page, default no image src or network requests, opt-in assigns 15 URLs, hide removes src; responsive layout passed. Remote delivery not tested.
+768px: Embedded main preview, three legal popups, responsive widths, enquiry notice and draft passed.
+768px: Embedded history page, default no image src or network requests, opt-in assigns 15 URLs, hide removes src; responsive layout passed. Remote delivery not tested.
+1440px: Embedded main preview, three legal popups, responsive widths, enquiry notice and draft passed.
+1440px: Embedded history page, default no image src or network requests, opt-in assigns 15 URLs, hide removes src; responsive layout passed. Remote delivery not tested.

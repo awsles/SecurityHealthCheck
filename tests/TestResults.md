@@ -11,3 +11,7 @@ Direct local HTTP and intercepted HTTP navigation blocked by browser administrat
 Static validation: exact 15 supplied URLs, all 15 entries and all narrative italics preserved; local links verified. Only these public files added or modified: `css/History.css`, `index.html`, `js/history-images.js`, `js/history-popup.js`, `moments-in-history.html`. No sample-report changes.
 
 Chromium: 320, 390, 768, 1024, and 1440px pass with an iframe srcdoc test fixture. Verified open/close, Escape from child frame, focus restoration, fallback links, and no horizontal overflow. Actual local/HTTP file navigation remains blocked. Remote image display not verified; supplied URLs are source pages. See v0.9.0.1-Checks.txt.
+
+## v0.9.4
+
+See v0.9.4-Checks.txt for actual test outputs. Static link, noindex, legal footer and image-src checks passed. Existing deployed assets byte-identical. Embedded Chromium main/legal/enquiry and history opt-in/disable tests passed at 320, 390, 768, and 1440px; remote images blocked during tests, actual image retrieval unverified. Direct file and virtual-origin multi-file navigation blocked by administrator policy. Cross-browser, full accessibility, real email and production performance tests outstanding.

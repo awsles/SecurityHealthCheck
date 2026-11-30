@@ -1,3 +1,7 @@
+# v0.9.4 — Current release instructions (supersede earlier planned milestones)
+
+Current baseline: v0.9.4. Read START-HERE.md, ROADMAP.md, design/LegalReview.md, design/DevelopmentPlaceholders.md and tests/ReleaseGates.md for the authoritative pre-publication status. No pricing or standardized commercial engagement scope will be disclosed. Contact and corporate endorsement remain placeholders; artwork clearance is deferred, not waived. The website contains draft privacy, terms, and accessibility pages, linked in the footer and in the preview. The history popup requires affirmative Load external images before contacting remote image providers. Preserve the approved theme, architecture, artwork and sample report. Do not publish this review package with incomplete legal particulars or unverified rights. The noindex directives are intentional, not access control.
+
 # SecurityHealthCheck.org — Website design and production specification
 
 **Version:** 0.9.0 · Advanced assessments and supporting artwork
