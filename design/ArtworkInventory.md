@@ -1,4 +1,4 @@
-# Artwork provenance and licensing — v0.5.1
+# Artwork provenance and licensing — v0.9.0
 
 No stock artwork, downloaded web imagery, external icon library, or redistributed fonts is used by the active website. All assets are local. This is a provenance record, not a legal clearance opinion.
 
@@ -8,7 +8,7 @@ No stock artwork, downloaded web imagery, external icon library, or redistribute
 |---|---|---|
 | assets/artwork/Lines1.svg | User-supplied `Lines1.svg`, unchanged from original attachment; byte-for-byte preserved | User-approved use; original creator and license not supplied. Confirm rights before public release. |
 | assets/branding/Logo.svg and Favicon.svg | User-supplied logo SVG (`SynergyLogo2.svg`), renamed without altering bytes | User approved mark use; ownership/permission not independently verified. Confirm before public release. |
-| assets/artwork/HiddenVulnerabilities.webp | Generated in this conversation 2026-11-30 via ChatGPT image generation; generation ID `f2de89f1-3248-4d5c-81ef-1eb3c2e981fb`; source `design/references/ArchitecturalStudy-original.png`; converted to WebP | Generated output terms below; fictional interior, not stock photography. |
+| assets/artwork/UnveilingGildedMechanism.jpg | User-supplied PNG `design/references/UnveilingGildedMechanism.png` (2026-11-30); converted to optimized JPEG 1648×927, quality 88 | Approved for this design iteration; creator, generation tool, original URL, and license not supplied. Confirm publication rights, including any depicted artwork or derivative-work issues, before public release. |
 | assets/artwork/ConnectedSculpture.webp | v0.2.3 ChatGPT generated image, generation ID `1e62bba2-3e3b-41f3-9386-07314c442adf`; original upload `a_high_end_abstract_3d_generative_style_scene_with.png`; converted to 1600px WebP | Generated output terms below. |
 | assets/artwork/Assessment-Email.svg | Original SVG authored in v0.4.0 for this project; no external icon paths | Generated output terms below; editable source included. |
 | assets/artwork/Assessment-Website.svg | Original SVG authored in v0.4.0, with an original shield/check emblem replacing the circular motif in v0.8.0; no external icon paths | Generated output terms below; editable source included. |
@@ -48,7 +48,8 @@ Installed system fonts only: Baskerville, Palatino Linotype, Book Antiqua, Palat
 - `assets/artwork/Assessment-Readiness.svg`: `7ce149d54664063746beae5d9823f3e511065c70673e56e65379681b671ca2de`
 - `assets/artwork/Assessment-Website.svg`: `3b82c57d047af63b7bdc10d33c39b82278d255df05ba4b620e0abc841de21835`
 - `assets/artwork/ConnectedSculpture.webp`: `b9bc188fdb4a2cbb340746755918e1916609dd58546ca4a91620484424869a55`
-- `assets/artwork/HiddenVulnerabilities.webp`: `5cef7b36131f70c45f87ae962e47e150556baf437318c45b8daaf7a940c5b1b0`
+- `assets/artwork/UnveilingGildedMechanism.jpg`: `7cb836da5d27c43fb3c4f90e0f48bdae9239761e38ee51e71f8ed46845004566`
+- `design/references/UnveilingGildedMechanism.png`: `0549ba9aa221322c2d3dc2031f0514c94ab2e3f2badb700998e17b27bcbbadfa`
 - `assets/artwork/Lines1.svg`: `6271c8920a183dfffe47779a214d0dfe16d940be490f0f61a71fef1c654de6cf`
 - `assets/branding/Favicon.svg`: `6f307b623cf01f36cecd57c5bff4264b0ffb1e7acb4107ac8a5d2ccb166cbdf3`
 - `assets/branding/Logo.svg`: `6f307b623cf01f36cecd57c5bff4264b0ffb1e7acb4107ac8a5d2ccb166cbdf3`
@@ -62,3 +63,6 @@ No new artwork, fonts or external dependencies. Existing source assets unchanged
 
 ## v0.8.0
 Original shield geometry authored for this release; no external assets or libraries. All other active artwork is byte-identical to v0.7.0.
+
+## v0.9.0
+The earlier generated architectural photo is retired to `design/archive-v0.8.0/HiddenVulnerabilities.webp` (SHA-256 `5cef7b36131f70c45f87ae962e47e150556baf437318c45b8daaf7a940c5b1b0`), original generation ID `f2de89f1-3248-4d5c-81ef-1eb3c2e981fb`. No external artwork was acquired for the new page. The new image is a user attachment of unverified origin; no assumption of AI generation or copyright clearance.

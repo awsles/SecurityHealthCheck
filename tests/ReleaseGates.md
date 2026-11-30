@@ -1,4 +1,4 @@
-# Release gates — v0.8.0
+# Release gates — v0.9.0
 
 ## Scope
 WCAG 2.1 AA is the target, not a certification. Current Chrome, Edge, Firefox, Safari (including iOS), desktop/tablet/mobile are target environments. No hosting or domain ownership work.
@@ -7,8 +7,8 @@ WCAG 2.1 AA is the target, not a certification. Current Chrome, Edge, Firefox, S
 - Verify actual latest Chrome/Edge, Firefox, Safari and iOS/Android browser/device behavior, including zoom, touch, reduced motion, and email client launch.
 - Full WCAG 2.1 AA manual and automated review, including screen readers, focus order, contrast over artwork, zoom/reflow, and text spacing. Reference: https://www.w3.org/TR/WCAG21/
 - Production network performance (mobile throttling, LCP, INP, CLS, real-world device measurements); static sizes are not field metrics.
-- Confirm mailbox delivery, copy fallback in actual browsers, privacy and legal statements, all claims and rights for supplied assets.
-- Retain sample-report placeholder until independent work is provided. Complete advanced assessments page and commercial/legal review in v0.9.
+- Confirm mailbox delivery, copy fallback in actual browsers, privacy and legal statements, all claims and rights for supplied assets, including the new image and any artwork depicted in it.
+- Retain sample-report placeholder until independent work is provided. Advanced assessments page implemented; complete commercial/legal review in v0.9.
 - At authorized release, approve metadata, canonical URLs, public sitemap and social image; remove noindex only when appropriate. Current robots.txt permits crawlers to see noindex; it is not access control.
 
 ## HTTP response-header requirements (configuration guidance only)

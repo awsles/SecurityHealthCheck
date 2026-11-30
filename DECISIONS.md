@@ -1,3 +1,8 @@
+# v0.9.0 decisions
+
+- Replace the architectural lead photograph with the supplied UnveilingGildedMechanism artwork; keep selection in Metropolitan.css. Publication rights pending confirmation.
+- Advanced Assessments page added; keep core service central, discover via Business Assurance and footer. No corporate name, pricing, or final legal wording yet.
+
 # Decision record — v0.7.0
 
 

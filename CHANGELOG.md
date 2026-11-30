@@ -1,3 +1,9 @@
+# v0.9.0 — Advanced assessments and supporting artwork
+
+- Replace the lead supporting artwork with user-supplied UnveilingGildedMechanism.jpg (optimized from PNG); CSS selection and descriptive caption updated. Preserve source and retired photo privately.
+- Add dedicated advanced assessments page with four readiness/alignment services, outcomes, and advisory boundaries. Link from home assurance, assurance page, and footer (except preserved sample report).
+- Retain all base functionality, noindex, local-only enquiry, and sample report placeholder. No external dependencies.
+
 # v0.8.0 — Technical QA
 
 - Original shield replaces circular motif in Website and Internet artwork.

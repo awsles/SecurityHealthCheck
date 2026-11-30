@@ -24,3 +24,6 @@ Verify exact eight headings on both pages, unchanged typography tokens and artwo
 - Test embedded preview at six widths, keyboard skip/disclosure, reduced motion, no-JS fallbacks, all supporting page layouts, and enquiry encoding/copy/reset.
 - Attempt separate source-file HTTP and file browser navigation; record blockers explicitly.
 - Sample solid palette contrast and measure uncompressed asset budgets; full WCAG, cross-browser, network performance, and production header checks remain release gates.
+
+## v0.9.0 additions
+Verify replacement image and caption, four advanced offerings, assurance/footer links, enquiry navigation, mobile layout, draft metadata, and original sample placeholder integrity. See current TestResults.md.

@@ -43,3 +43,6 @@ Supporting artwork: warm bronze/graphite dimensional sculpture, architectural ph
 
 ## v0.6.0
 All architecture narratives start collapsed; the first layer is highlighted. Contact uses the Metropolitan two-column local enquiry panel (single column on small screens), validated inputs, optional organization size/interests/message, direct mailto, prepared draft, copy/select fallback and reset. No new artwork.
+
+## v0.9.0
+Lead artwork uses `--lead-supporting-image` to select `UnveilingGildedMechanism.jpg`. Advanced cards use existing bordered panels, serif headings, and theme tokens. Two-column grid collapses to one at 720px.

@@ -16,3 +16,6 @@ Approved immersive hero unchanged. Business challenge plus supporting artwork/sh
 
 ## v0.6.0
 All architecture narratives start collapsed; the first layer is highlighted. Contact uses the Metropolitan two-column local enquiry panel (single column on small screens), validated inputs, optional organization size/interests/message, direct mailto, prepared draft, copy/select fallback and reset. No new artwork.
+
+## v0.9.0 Advanced Assessments
+Dark sub-hero → light 2×2 readiness cards → dark deliverables strip → light advisory boundaries and enquiry CTA. Accessible from Business Assurance and footer; existing header retained.

@@ -35,7 +35,7 @@
 .artwork-note p:not(.eyebrow),.risk-art p:not(.eyebrow){color:var(--muted)}
 
 /* Theme-owned lead artwork: change only this property to swap the decorative image. */
-:root{--lead-supporting-image:url('../assets/artwork/HiddenVulnerabilities.webp');--surface-contrast:#eae3d7;--image-border:#d7cdbd}
+:root{--lead-supporting-image:url('../assets/artwork/UnveilingGildedMechanism.jpg');--surface-contrast:#eae3d7;--image-border:#d7cdbd}
 .theme-lead-art{background-image:var(--lead-supporting-image);background-color:var(--paper2);border:1px solid var(--image-border)}
 .scenario-card,.detail-service{background:var(--panel-background);border-radius:var(--panel-radius)}
 #process{background:var(--paper2)}.faq-section{background:var(--paper)}

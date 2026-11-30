@@ -1,12 +1,7 @@
-# Static checks and asset budgets
+# v0.9.0 static audit
 
-- PASS: seven source pages: local links and fragments, image alt attributes, unique IDs, one H1/main, language, noindex, metadata, CSS URLs, SVG XML and JS syntax checked.
-- PASS: sampled solid contrast Main text/paper: 13.29:1 (target 4.5:1).
-- PASS: sampled solid contrast Muted/paper: 5.83:1 (target 4.5:1).
-- PASS: sampled solid contrast Accent/panel: 6.33:1 (target 4.5:1).
-- PASS: sampled solid contrast Hero text/dark: 13.83:1 (target 4.5:1).
-- PASS: sampled solid contrast Hero muted/dark: 8.80:1 (target 4.5:1).
-- PASS: sampled solid contrast Primary button: 6.40:1 (target 4.5:1).
-- PASS: sampled solid contrast Field border/paper: 5.02:1 (target 3:1).
-- PASS: sampled solid contrast Diagram text/dark: 13.06:1 (target 4.5:1).
-- INFO: public source tree 547,051 bytes; hero SVG 70,205, six CSS files 29,917, three JS files 6,107 bytes uncompressed. No external fonts or libraries; lazy images retain dimensions. Not real-world performance metrics.
+PASS: Eight source pages: local links/fragments, image alternatives, unique IDs, H1/main, noindex, CSS URLs, SVG XML, JS syntax.
+PASS: Sample report, three scripts, original Lines1.svg, and logo byte-identical to v0.8.0.
+- Public source size: 791,384 bytes. JPEG: 463,429 bytes.
+- All new artwork and site code are local. No new external runtime dependencies. Draft noindex retained.
+- Historical contrast measurements in archive-v0.8.0/StaticAudit.md; no claim of fresh complete contrast audit.

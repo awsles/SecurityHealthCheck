@@ -1,0 +1,3 @@
+PASS: Eight source pages: local links/fragments, image alternatives, unique IDs, H1/main, noindex, CSS URLs, SVG XML, JS syntax.
+PASS: Sample report, three scripts, original Lines1.svg, and logo byte-identical to v0.8.0.
+PASS: Embedded Chromium: new image, advanced-page dialog, four cards, enquiry flow, dialog close and no horizontal overflow at 320, 390, 768, 1024, 1440px.

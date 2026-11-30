@@ -1,6 +1,6 @@
 # Development roadmap
 
-Current release: v0.8.0. Each release is a complete source-tree ZIP; milestone numbers may be combined and fourth-part patch versions used for corrections. No hosting or domain ownership work is in scope.
+Current release: v0.9.0. Each release is a complete source-tree ZIP; milestone numbers may be combined and fourth-part patch versions used for corrections. No hosting or domain ownership work is in scope.
 
 | Version | Milestone | Acceptance / output |
 |---|---|---|
@@ -17,7 +17,9 @@ Current release: v0.8.0. Each release is a complete source-tree ZIP; milestone n
 | 0.6.0–0.6.7 | Website | Implemented requested content, assurance and local enquiry builder in v0.6.0; sample report placeholder retained (independent work) |
 | 0.7.0–0.7.4 | Refinement | Combined in v0.7.0; title case, editorial, mobile and interaction refinement |
 | 0.8.0–0.8.6 | QA | Combined in v0.8.0; see TestResults.md for actual coverage and outstanding browser/accessibility/production checks |
-| 0.9.0–0.9.7+ | Final commercial and legal | Endorsement decision, pricing, scope, verify contact mailbox, advanced assessments page, approved regulatory copy, privacy and terms, claims/rights verification, release candidate and fixes |
+| 0.9.0 | Advanced assessments | Complete; dedicated readiness page and replacement supporting artwork |
+| 0.9.1 | Commercial and corporate details | Endorsement, pricing, scope, and contact confirmation |
+| 0.9.2+ | Legal and release QA | Approved regulatory copy, privacy and terms, claims/rights verification, release candidate and outstanding QA |
 | 1.0.0 | Production-ready package | Approved static website, assets, docs and test results; not deployment |
 
-Next: resolve outstanding QA checks and proceed to v0.9 pre-production. Enquiry is local-only with direct email; no alternative enquiry integrations planned. No additional logo exploration; commercial, legal and regulatory matters deferred until v0.9.
+Next: v0.9.1 commercial and corporate decisions; outstanding QA remains a release gate. Enquiry is local-only with direct email; no alternative enquiry integrations planned. No additional logo exploration; commercial, legal and regulatory matters deferred until v0.9.
