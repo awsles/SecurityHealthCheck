@@ -1,3 +1,10 @@
+# v0.9.4.2 — Email and historical image refinements
+
+- Removed the homepage historical image note; changed the example sender to accounts@supplier.example.
+- One-way Show External Images button; control and status disappear after activation. No requests before activation.
+- Replaced Banksy photograph with supplied Wikimedia URL and credit; retained original article destination. Updated CSP and privacy notice.
+- Rights and any legally required consent withdrawal remain open release gates.
+
 # v0.9.4.1 — Illustrative email presentation
 
 - Display the supplied example email verbatim in a white, bordered, monospace box, preserving line breaks and wrapping long text on mobile. Quiz answers, feedback and all other website content unchanged.

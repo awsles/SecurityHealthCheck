@@ -1,3 +1,7 @@
+# v0.9.4.2 — Targeted regression
+
+Static and embedded Chromium checks passed at 320, 390, 768, and 1440 px. See v0.9.4.2-Checks.txt and Check-v0.9.4.2.py. Image responses simulated; actual remote delivery, direct multi-file navigation, and cross-browser testing remain unverified.
+
 # v0.9.4.1 — Targeted regression
 
 PASS: Embedded Chromium at 320, 390, 768, and 1440 px: white background, monospace stack, preserved line breaks, no horizontal overflow inside email, correct-answer feedback and reset. Source and preview use identical markup and CSS rule. Direct multi-file and cross-browser testing not repeated. Previous production gates remain open.

@@ -4,7 +4,6 @@
  const images=[...document.querySelectorAll('.history-image')];let enabled=false;
  for(const image of images){
   const credit=image.closest('figure').querySelector('.history-image-credit');
-  image.dataset.originalCredit=credit?.textContent||'';
   image.addEventListener('error',()=>{
    if(!enabled||!image.hasAttribute('src')||image.hidden)return;
    const alternatives=(image.dataset.remaining||'').split('|').filter(Boolean),next=alternatives.shift();
@@ -12,15 +11,19 @@
    image.hidden=true;image.nextElementSibling.hidden=false;image.nextElementSibling.textContent='Image unavailable — open source ↗';
   });
  }
- function update(){
+ function showImages(){
+  if(enabled)return;
+  enabled=true;
   for(const image of images){
-   const credit=image.closest('figure').querySelector('.history-image-credit');if(credit)credit.textContent=image.dataset.originalCredit;
-   const fallback=image.nextElementSibling;
-   if(enabled){image.dataset.remaining=image.dataset.alternatives||'';image.hidden=false;fallback.hidden=true;image.src=image.dataset.src;}
-   else{image.hidden=true;image.removeAttribute('src');fallback.hidden=false;fallback.textContent='Open original source ↗';}
+   image.dataset.remaining=image.dataset.alternatives||'';
+   image.hidden=false;image.nextElementSibling.hidden=true;image.src=image.dataset.src;
   }
-  control.setAttribute('aria-pressed',String(enabled));control.textContent=enabled?'Hide external images':'Load external images';status.textContent=enabled?'External images enabled for this page.':'External images are not loaded.';
+  control.hidden=true;
+  if(status)status.hidden=true;
+  // Move keyboard focus away from the now-hidden button.
+  const heading=document.querySelector('.history-body h2');
+  if(heading){heading.setAttribute('tabindex','-1');heading.focus({preventScroll:true});}
  }
- if(control){control.hidden=false;control.addEventListener('click',()=>{enabled=!enabled;update();});}
+ if(control){control.hidden=false;control.addEventListener('click',showImages,{once:true});}
  document.addEventListener('keydown',event=>{if(event.key==='Escape'&&window.parent!==window)window.parent.postMessage('shc-history-close','*');});
 })();

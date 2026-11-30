@@ -1,3 +1,8 @@
+# v0.9.4.2 — Requested presentation updates
+
+- One-way image activation per page view; preserve pre-load privacy explanation and provider list. Reload/reopen resets the view.
+- Use the exact supplied Wikimedia image URL and attribution, with safe new-tab credit links. Original image click destination retained. No rights clearance implied.
+
 # v0.9.4.1 — Approved quiz presentation
 
 - White email box, monospace type, exact supplied From and Subject lines, blank line, and body. Existing quiz behavior unchanged.

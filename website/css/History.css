@@ -37,3 +37,6 @@
 .history-image-fallback{font-size:11px;min-height:56px;font-weight:400}
 
 .history-privacy{border:1px solid var(--line);padding:16px;margin:0 0 24px;background:var(--paper2);font-size:14px}.history-privacy p{margin:0 0 10px}.history-privacy button{font:inherit;font-weight:700;background:var(--dark);color:var(--paper);padding:10px 14px;border:1px solid var(--dark);border-radius:3px;cursor:pointer;min-height:44px}.history-privacy details{margin:10px 0;overflow-wrap:anywhere}.history-privacy summary{cursor:pointer}.history-privacy button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+.history-privacy #history-load[hidden],.history-privacy #history-privacy-status[hidden]{display:none!important}
+.history-image-credit a{overflow-wrap:anywhere}

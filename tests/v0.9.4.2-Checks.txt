@@ -1,0 +1,6 @@
+PASS: source and preview email/note, privacy wording, 15 gated image URLs, exact Banksy URL, credit links, original click destination, CSP and provider list.
+PASS: 320px embedded history: no pre-click requests; 15 src assigned; button/status hidden; no overflow; new page resets.
+PASS: 390px embedded history: no pre-click requests; 15 src assigned; button/status hidden; no overflow; new page resets.
+PASS: 768px embedded history: no pre-click requests; 15 src assigned; button/status hidden; no overflow; new page resets.
+PASS: 1440px embedded history: no pre-click requests; 15 src assigned; button/status hidden; no overflow; new page resets.
+Remote image delivery and direct multi-file navigation not verified.

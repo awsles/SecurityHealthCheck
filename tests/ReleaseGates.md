@@ -10,3 +10,7 @@
 
 ## Header configuration guidance only
 Retain page-specific CSP. Homepage requires same-origin framing for history popup; allow only designated image providers on history page and same-origin framing of that page. Do not apply a conflicting blanket X-Frame-Options DENY to history page; SAMEORIGIN there, DENY elsewhere if appropriate. Set frame-ancestors via HTTP headers, not meta. Retain no-referrer, nosniff, restrictive permissions policy, and appropriate HTTPS/HSTS following actual configuration validation. No deployment assertions.
+
+## v0.9.4.2 additional review
+
+- Confirm whether image-loading consent and a withdrawal mechanism are legally required; the requested one-way activation is not a determination of consent compliance. The Wikipedia fair-use credit is not permission for commercial reuse.

@@ -2,6 +2,10 @@
 
 No stock artwork, downloaded web imagery, external icon library, or redistributed fonts is used by the active website. Existing artwork assets are local; v0.9.0.1 adds provisional external image references in the history feature only. This is a provenance record, not a legal clearance opinion.
 
+## v0.9.4.2 history update
+
+Banksy photograph replaced with the user-specified Wikipedia URL and attribution, recorded in `HistoryImageSources.json`. The original Sotheby’s article remains the image click destination. Rights remain unverified.
+
 ## Active assets
 
 | Website asset | Exact origin / transformation | Rights and status |
@@ -96,7 +100,7 @@ Source Markdown SHA-256: `ee7927c0126f18a6fb856b0fea463869ff0ff552cae4fb883db34a
 The original article hyperlinks and captions remain unchanged; direct image URLs replace the invalid page-as-image references. No assets generated or downloaded. See `HistoryImageSources.json` for exact source and image URL pairs, credits, and licensing. For the David and Vermeer entries, the displayed images come from credited alternate publishers; the original supplied article remains the click destination. For the Van Gogh entry, the primary image returned HTTP 403 to the research tool. Fallbacks are https://www.nationalgalleries.org/sites/default/files/VanGogh_blog_banner.jpeg (NGS) and https://cdn.sanity.io/images/cxgd3urn/production/6c52795dcc5926e9c6472d471360775c6fd08baf-5477x3500.jpg (The Art Newspaper; https://www.theartnewspaper.com/2022/07/14/ghostly-self-portrait-of-van-gogh-discovered-on-the-back-of-his-painting-of-a-peasant). These are not cleared for commercial use. All external imagery must be cleared, or replaced by approved assets, before launch. In particular the Bramah lock image is CC BY-NC-SA 4.0, not commercially licensed. Browser access depends on provider availability and hotlink policy.
 
 - 1. Michelangelo’s David and the fractures in its supporting marble — Victoria and Albert Museum: https://www.ansa.it/webimages/img_700/2014/4/30/b5f188cd6eaae9bc8b7a0df3f40807f8.jpg — Unverified; ANSA image rights need clearance.
-- 2. Love is in the Bin — Sotheby’s: https://sothebys-com.brightspotcdn.com/dims4/default/522ebaa/2147483647/strip/true/crop/1800x413%2B0%2B1707/resize/1440x330%21/quality/90/?url=http%3A%2F%2Fsothebys-brightspot.s3.amazonaws.com%2Fdotcom%2F8f%2Fcd%2F387d61724c5da3914c515934de1b%2Fbanksy-love-is-in-the-bin.jpg — Unverified; artwork and photograph rights.
+- 2. Love is in the Bin — Sotheby’s: https://upload.wikimedia.org/wikipedia/en/f/fe/Love_is_in_the_Bin.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled — User-supplied Wikipedia fair-use attribution; not a commercial-use license. Clearance deferred.
 - 3. The Scream and its fading pigments — MUNCH museum: https://www.munch.no/globalassets/konservering/thescream-research.jpg?mode=Max&quality=50&w=800 — Unverified; museum research image.
 - 4. X-ray of the hidden self-portrait — National Galleries of Scotland: https://www.nationalgalleries.org/sites/default/files/styles/ngs_default/public/features/X-ray%20image%20of%20Vincent%20Van%20Gogh%20self-portrait%2C%20National%20Galleries%20of%20Scotland_0.jpg?itok=sdm_Tqwu — Unverified; primary URL returned 403 in research; alternate publisher image available.
 - 5. The discovery and reconstruction of The Enchanted Pose — Museum of Modern Art: https://www.moma.org/wp/inside_out/wp-content/uploads/2013/10/Enchanted-Pose-1927.-With-xrays.jpg — Copyright identified; permission required for commercial publication; https://www.moma.org/permissions
